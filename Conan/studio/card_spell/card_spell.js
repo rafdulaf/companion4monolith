@@ -156,7 +156,7 @@ var CardSpell = mergeObject(StudioItem, {
             + "<div class=\"eqcolspell\">"
             + "<div class=\"spell-preview\">"
                 + "<h1>" + CardSpell._i18n.header2 + "</h1>"
-                + "<div class=\"preview\"></div>"
+                + "<div id=\"preview\" class=\"preview\"></div>"
             + "</div>"
             + "</div>"
             + "</div>",

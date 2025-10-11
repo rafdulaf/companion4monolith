@@ -9,6 +9,8 @@ Studio._i18n = {
     'printmargin': "Print with cut margins",
     'printcardEmpty': "You did not select any element to print",
     'exportcardsLabel': "Export",
+    'exportcardsLabelJSON': "Export as JSON",
+    'exportcardsLabelPhoto': "Export as images",
     'exportcardsHint': "Select the items and then click on the export button.",
     'exportcardEmpty': "You did not select any element to export",
     'importcardsLabel': "Import",

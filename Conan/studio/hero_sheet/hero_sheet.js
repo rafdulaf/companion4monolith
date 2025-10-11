@@ -222,7 +222,7 @@ var HeroSheet = mergeObject(StudioItem, {
             + "</div>"
             + "<div class=\"sheet-preview\">"
                 + "<h1>" + HeroSheet._i18n.header2 + "</h1>"
-                + "<div class=\"preview\"></div>"
+                + "<div id=\"preview\" class=\"preview\"></div>"
             + "</div>"
             + "</div>"
             + "</div>",

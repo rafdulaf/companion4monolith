@@ -215,9 +215,13 @@ var Studio = {
                 fn: "Studio._allin();"
             }],
             [{
-                icon: 'studio-icon-exportcards',
-                label: Studio._i18n.exportcardsLabel,
-                fn: "Studio._exportCards()"
+                icon: 'studio-icon-exportcards-json',
+                label: Studio._i18n.exportcardsLabelJSON,
+                fn: "Studio._exportCardsAsJSON()"
+            }, {
+                icon: 'studio-icon-exportcards-photo',
+                label: Studio._i18n.exportcardsLabelPhoto,
+                fn: "Studio._exportCardsAsPhotos()"
             }]
         );
         // share back of spell and equipment
@@ -247,7 +251,41 @@ var Studio = {
         }
     },
 
-    _exportCards: function()
+    _exportCardsAsPhotos: function()
+    {
+        if ($(".printcards > ~input:checked").length == 0)
+        {
+            About.warnToast(Studio._i18n.exportcardEmpty);
+            return;
+        }
+        else
+        {
+            let selection = $("input[data-index]:checked").map((a,b) => { let $b = $(b); return { name:$b.prop("name"),  index: $b.data("index"), elt: $b.next().children().get(0) }; }).get();
+            for (let s of selection)
+            {
+                let label = $(s.elt).find(".name").contents()
+                    .map(function() {
+                        return $(this).text().trim();
+                    })
+                    .get()
+                    .join(" ")
+                    .replace(/\s+/g, " ")
+                    .trim();
+                label = label.normalize("NFD")
+                                                        .replace(/[\u0300-\u036f]/g, "")
+                                                        .trim()
+                                                        .replace(/\s+/g, "_")
+                                                        .replace(/[^a-zA-Z0-9._-]/g, "")
+                                                        .replace(/_+/g, "_")
+                                                        .replace(/^[._]+|[._]+$/g, "")
+                                                        .toLowerCase();
+                
+                Studio._exportElement(s.elt, s.name + "-" + label + ".webp");
+            }
+        }
+    },
+
+    _exportCardsAsJSON: function()
     {
         if ($(".printcards > ~input:checked").length == 0)
         {
@@ -282,7 +320,48 @@ var Studio = {
                 window.URL.revokeObjectURL(url);  
             }, 0);    
         }
-    }
+    },
+    
+    _exportElement: async function (id, filename)
+    {
+        console.log("Converting " + id + " => " + filename);
+        let element = id instanceof HTMLElement ? id : document.getElementById(id);
+        element.scrollIntoView();
+        
+        // Preparing
+        let count = element.getAttribute("data-count");
+        element.removeAttribute("data-count", 0); // Remove the multiplicator for many items
+        element.style.zoom = 1;
+        element.style.transform = "none";
+        
+        await document.fonts.ready;
+
+        const dataUrl = await modernScreenshot.domToWebp(element.children[0], {
+            scale: window.devicePixelRatio,
+            quality: 0.95
+        });
+
+        // Fixing
+        if (count)
+        {
+            element.setAttribute("data-count", count);
+        }
+        element.style.backgroundColor = null;
+        element.children[0].style.margin = null;
+        element.style.zoom = null;
+        element.style.transform = null;
+
+        // Export
+        console.log("Saving", filename);
+        let a = document.createElement("a");
+        a.href = dataUrl;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(function() {
+            document.body.removeChild(a);
+        }, 0);    
+    }    
 };
 
 Utils._toInitialize.push(Studio.init);

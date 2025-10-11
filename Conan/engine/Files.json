@@ -39,6 +39,7 @@
         "encyclopedia/lang/encyclopedia.LANGUAGE.js",
         "studio/studio.js",
         "studio/lang/studio.LANGUAGE.js",
-        "studio/studio_item.js"
+        "studio/studio_item.js",
+        "studio/vendors/modern-screenshot-4.7.0.js"        
     ]
 }

@@ -9,6 +9,8 @@ Studio._i18n = {
     'printmargin': "Stampa gli indicatori di taglio",
     'printcardEmpty': "Non hai selezionato nessun elemento da stampare",
     'exportcardsLabel': "Esportatore",
+    'exportcardsLabelJSON': "Esporta come JSON",
+    'exportcardsLabelPhoto': "Esporta come immagini",
     'exportcardsHint': "Seleziona gli oggetti e clicca su Esportatore.",
     'exportcardEmpty': "Non hai selezionato nessun elemento da esportare",
     'importcardsLabel': "Importare",

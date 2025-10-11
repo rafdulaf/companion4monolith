@@ -759,6 +759,7 @@ const urlsToCache = [
 	"engine/studio/studio.css",
 	"engine/studio/studio.js",
 	"engine/studio/studio_item.js",
+	"engine/studio/vendors/modern-screenshot-4.7.0.js",
 	"engine/tutorial/lang/tutorial.LANGUAGE.js",
 	"engine/tutorial/tutorial.css",
 	"engine/tutorial/tutorial.js",

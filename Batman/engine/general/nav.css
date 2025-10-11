@@ -487,6 +487,7 @@ ul.floatingactions {
 }
 ul.floatingactions li  {
     display: inline-block;
+    margin-left: 5px;
 }
 ul.floatingactions li a {
     display: flex;

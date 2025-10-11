@@ -17,6 +17,18 @@
   content: "\f019";
   font-size: 24px;  
 }
+.studio-icon-exportcards-json:before {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  content: "\f019";
+  font-size: 24px;  
+}
+.studio-icon-exportcards-photo:before {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  content: "\f03e";
+  font-size: 24px;  
+}
 
 .studio-icon-printcards:before {
   font-family: "Font Awesome 5 Free";

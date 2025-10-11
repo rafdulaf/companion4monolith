@@ -438,7 +438,7 @@ var Tile = mergeObject(StudioItem, {
             + "</div>"
             + "<div class=\"tile-preview\">"
                 + "<h1>" + Tile._i18n.header2 + "</h1>"
-                + "<div class=\"preview\"></div>"
+                + "<div id=\"preview\" class=\"preview\"></div>"
             + "</div>"
             + "</div>"
             + "</div>",
