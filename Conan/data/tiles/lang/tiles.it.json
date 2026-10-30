@@ -1482,6 +1482,142 @@
         "enraged-bull": {
             "name": "Toro Furioso",
             "size": 70
-        }        
+        },
+        "yara": {
+            "name": "Yara"
+        },
+        "high-priest": {
+            "name": "TODO TRANSLATE High Priest"
+        },
+        "yag-kosha": {
+            "name": "Yag-Kosha",
+            "quote": {
+                "text": "TODO TRANSLATE “I am Yag-Kosha, the last of my race. I have lived for a thousand years in this tomb, and I have seen the world change. I have seen the rise and fall of empires, the coming and going of kings. I have seen men who were once mighty become dust, and I have seen the weak rise to power. But through it all, I have remained here, a silent witness to the passage of time.”",
+                "origin": "TODO TRANSLATE The Tower of the Elephant"
+            }
+        },
+        "spawn-of-the-spider-god": {
+            "name": "TODO TRANSLATE Spawn of the Spider-God"
+        },
+        "perfumed-fop": {
+            "name": "TODO TRANSLATE Perfumed Fop"
+        },
+        "dancer": {
+            "name": "TODO TRANSLATE Dancer"
+        },
+        "conan-the-rogue": {
+            "name": "TODO TRANSLATE Conan The Rogue"
+        },
+        "hunting-spider": {
+            "name": "TODO TRANSLATE Hunting Spider",
+            "quote": {
+                "text": "Tirandosi indietro, con la spada in alto, vide l'orrore toccare il pavimento, ruotare e correre velocemente verso di lui con una rapidità spaventosa; era un gigantesco ragno nero, grande come lo si può vedere grande solo in un incubo notturno. Era largo quanto un maiale, e le otto gambe spesse e pelose guidavano quel corpo da orco sul pavimento a un'andatura precipitosa; quattro occhi, infernali e brillanti, splendevano di una orribile intelligenza, e le zanne stillavano veleno. Conan capi dal bruciore della spalla, che era stata toccata solo da qualche goccia quando la bestia lo aveva mancato, che quel veleno dava una morte rapida e silenziosa.",
+                "origin": "La Torre dell'Elefante"
+            }
+        },
+        "zamorian-guards": {
+            "name": "Zamorian Guards",
+            "size": 78
+        },
+        "lions": {
+            "name": "TODO TRANSLATE Lions"
+        },
+        "brutes": {
+            "name": "TODO TRANSLATE Brutes"
+        },
+        "spider-god-cultits": {
+            "name": "TODO TRANSLATE Spider-God Cultists"
+        },
+        "black-hand-assassins": {
+            "name": "TODO TRANSLATE Black Hand Assassins"
+        },
+        "valeria-of-the-red-brotherhood": {
+            "name": "TODO TRANSLATE Valeria of the Red Brotherhood",
+            "size": 83
+        },
+        "strom": {
+            "name": "Strom"
+        },
+        "captain-ophelia": {
+            "name": "TODO TRANSLATE Captain Ophelia"
+        },
+        "red-silas": {
+            "name": "TODO TRANSLATE Red Silas"
+        },
+        "malacar": {
+            "name": "Malacar"
+        },
+        "cannibal-pirates": {
+            "name": "TODO TRANSLATE Cannibal Pirates"
+        },
+        "drowned-pirates": {
+            "name": "TODO TRANSLATE Drowned Pirates"
+        },
+        "rotting-pirates": {
+            "name": "TODO TRANSLATE Rotting Pirates"
+        },
+        "strange-villagers": {
+            "name": "TODO TRANSLATE Strange Villagers",
+            "size": 73
+        },
+        "dagon-cultists": {
+            "name": "TODO TRANSLATE Dagon Cultists"
+        },
+        "abhorrent-tentacles": {
+            "name": "TODO TRANSLATE Abhorrent Tentacles"
+        },
+        "tentacles-from-the-deep": {
+            "name": "TODO TRANSLATE Tentacles from the Deep"
+        },
+        "pirate-skeletons": {
+            "name": "TODO TRANSLATE Pirate Skeletons",
+            "size": 80
+        },
+        "lurker-in-the-deep": {
+            "name": "TODO TRANSLATE Lurker in the Deep"
+        },
+        "horror-from-the-sea": {
+            "name": "TODO TRANSLATE Horror from the Sea"
+        },
+        "aengus": {
+            "name": "Aengus"
+        },
+        "alcina": {
+            "name": "Alcina"
+        },
+        "aleister": {
+            "name": "Aleister"
+        },
+        "chaghatai": {
+            "name": "Chaghatai"
+        },
+        "davor": {
+            "name": "Davor"
+        },
+        "elira": {
+            "name": "Elira"
+        },
+        "gudrun": {
+            "name": "Gudrun"
+        },
+        "hanzi": {
+            "name": "Hanzi"
+        },
+        "kane": {
+            "name": "Kane"
+        },
+        "mhambi": {
+            "name": "Mhambi"
+        },
+        "nafiza": {
+            "name": "Nafiza"
+        },
+        "xyphon": {
+            "name": "Xyphon"
+        },
+        "conan-the-usurper": {
+            "name": "TODO TRANSLATE Conan The Usurper",
+            "size": 76
+        }
     }
 }

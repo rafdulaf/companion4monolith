@@ -61,6 +61,10 @@
             "title": "Tir précis",
             "text": "Quand vous attaquez à distance, la puissance de défense de votre cible est diminuée de 1."
         },
+        "drown": {
+            "title": "Noyade",
+            "text": "Lorsque vous attaquez un Héros dans une zone d’eau et lui infligez des dégâts, celui-ci place un pion Noyade {token_drowning} sur la case Attaque au corps-à-corps ou la case Mouvement de sa fiche de Héros. Chaque pion {token_drowning} réduit de 1 l’indice de saturation de cette action. Lorsque l’un des deux indices de saturation est réduit à zéro, le Héros meurt immédiatement. Si un Héros dans une zone hors de l’eau se déclare En récupération lors de la phase de Déclaration de l’état des Héros, retirez tous les pions {token_drowning} de sa fiche de Héros."
+        },
         "blocking": {
             "title": "Bloqueur",
             "text": "Les unités adverses ne peuvent pas sortir de votre zone, sauf celles ayant la compétence Insaisissable, Intangible, ou Vol.",
