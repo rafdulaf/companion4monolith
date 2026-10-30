@@ -211,6 +211,7 @@
         "belit-queen-of-the-black-coast": {
             "name": "Bêlit",
             "subname": "Queen of the Black Coast",
+            "subnameSize": 50,
             "quote": {
                 "text": "Bêlit turned toward Conan, her bosom heaving, her eyes flashing. Fierce fingers of wonder caught at his heart. She was slender, yet formed like a goddess: at once lithe and voluptuous. Her only garment was a broad silken girdle. Her white ivory limbs and the ivory globes of her breasts drove a beat of fierce passion through the Cimmerian’s pulse, even in the panting fury of battle. Her rich black hair, black as a Stygian night, fell in rippling burnished clusters down her supple back. Her dark eyes burned on the Cimmerian.\nShe was untamed as a desert wind, supple and dangerous as a she-panther.",
                 "origin": "Queen of the Black Coast"
@@ -505,6 +506,114 @@
         },
         "vasha": {
             "name": "Vasha"
+        },
+        "yara": {
+            "name": "Yara"
+        },
+        "spirit-of-yag-kosha": {
+            "name": "Spirit of Yag-Kosha",
+            "nameSize": 38
+        },
+        "sakarah": {
+            "name": "Sakarah"
+        },
+        "razavi": {
+            "name": "Razavi"
+        },
+        "natohk": {
+            "name": "Natohk"
+        },
+        "valeria-of-the-red-brotherhood": {
+            "name": "Valeria of the Red Brotherhood",
+            "nameSize": 32
+        },
+        "strom": {
+            "name": "Strom"
+        },
+        "captain-ophelia": {
+            "name": "Captain Ophelia"
+        },
+        "red-silas": {
+            "name": "Red Silas"
+        },
+        "malacar": {
+            "name": "Malacar"
+        },
+        "aengus": {
+            "name": "Aengus",
+            "nameSize": 37,
+            "subname": ", From the Hills",
+            "subnameSize": 48
+        },
+        "alcina": {
+            "name": "Alcina",
+            "nameSize": 37,
+            "subname": ", From Parts Unknown",
+            "subnameSize": 48
+        },
+        "aleister": {
+            "name": "Aleister",
+            "nameSize": 37,
+            "subname": ", From Civilized Lands",
+            "subnameSize": 48
+        },
+        "chaghatai": {
+            "name": "Chaghatai",
+            "nameSize": 37,
+            "subname": ", From the Steppes",
+            "subnameSize": 48
+        },
+        "davor": {
+            "name": "Davor",
+            "nameSize": 37,
+            "subname": ", From the blood of Jhebbal Sag",
+            "subnameSize": 44
+        },
+        "elira": {
+            "name": "Elira",
+            "nameSize": 37,
+            "subname": ", From the Blood of a Demon",
+            "subnameSize": 48
+        },
+        "gudrun": {
+            "name": "Gudrun",
+            "nameSize": 37,
+            "subname": ", From the North",
+            "subnameSize": 48
+        },
+        "hanzi": {
+            "name": "Hanzi",
+            "nameSize": 37,
+            "subname": ", From the Streets",
+            "subnameSize": 48
+        },
+        "kane": {
+            "name": "Kane",
+            "nameSize": 37,
+            "subname": ", From the Blood-stained tide",
+            "subnameSize": 48
+        },
+        "mhambi": {
+            "name": "Mhambi",
+            "nameSize": 37,
+            "subname": ", From the Wilds",
+            "subnameSize": 48
+        },
+        "nafiza": {
+            "name": "Nafiza",
+            "nameSize": 37,
+            "subname": ", From the Shadows",
+            "subnameSize": 48
+        },
+        "xyphon": {
+            "name": "Xyphon",
+            "nameSize": 37,
+            "subname": ", From the Blood of Acheron",
+            "subnameSize": 48
+        },
+        "conan-the-usurper": {
+            "name": "Conan The Usurper",
+            "nameSize": 37
         }
     }
 }

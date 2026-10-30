@@ -1487,6 +1487,146 @@
         "enraged-bull": {
             "name": "Taureau enragé",
             "size": 70
+        },
+        "yara": {
+            "name": "Yara"
+        },
+        "high-priest": {
+            "name": "Grand Prêtre"
+        },
+        "yag-kosha": {
+            "name": "Yag-Kosha",
+            "quote": {
+                "text": "Il était un vieil homme, mais il avait encore la force de ses jeunes années. Il était grand et mince, avec des yeux d’un bleu profond et des cheveux blancs qui tombaient en mèches sur ses épaules. Sa peau était tannée par le soleil et marquée par les années passées à travailler dans les champs. Il portait une tunique simple et un manteau de laine, et ses mains étaient calleuses et rugueuses.",
+                "origin": "La Tour de l'Elephant"
+            }
+        },
+        "spawn-of-the-spider-god": {
+            "name": "Rejeton du Dieu-Araignée"
+        },
+        "perfumed-fop": {
+            "name": "Précieux Parfumé",
+            "size": 70
+        },
+        "dancer": {
+            "name": "Danseuse"
+        },
+        "conan-the-rogue": {
+            "name": "Conan Le Vaurien",
+            "size": 78
+        },
+        "hunting-spider": {
+            "name": "Araignée Chasseuse",
+            "size": 75,
+            "quote": {
+                "text": "Bondissant en arrière, son épée brandie haut dans les airs, il vit l'horreur atteindre le sol, faire volte-face puis fondre sur lui à une vitesse hallucinante. C'était une gigantesque araignée noire, comme on ne peut en voir que dans les cauchemars. Elle était aussi grosse qu'un porc ; cet ogre monté sur huit pattes épaisses et velues traversa la pièce à une vitesse prodigieuse. Ses quatre yeux brillants luisaient d'une intelligence maléfique et ses crocs dégouttaient un venin que Conan savait foudroyant et mortel.",
+                "origin": "La Tour de l'Elephant"
+            }
+        },
+        "zamorian-guards": {
+            "name": "Gardes Zamoriens",
+            "size": 75
+        },
+        "lions": {
+            "name": "Lions"
+        },
+        "brutes": {
+            "name": "Brutes"
+        },
+        "spider-god-cultits": {
+            "name": "Adorateurs du Dieu-Araignée"
+        },
+        "black-hand-assassins": {
+            "name": "Assassins de la Main Noire"
+        },
+        "valeria-of-the-red-brotherhood": {
+            "name": "Valeria de la Fraternité Rouge",
+            "size": 83
+        },
+        "strom": {
+            "name": "Strom"
+        },
+        "captain-ophelia": {
+            "name": "Capitaine Ophelia"
+        },
+        "red-silas": {
+            "name": "Silas le Rouge"
+        },
+        "malacar": {
+            "name": "Malacar"
+        },
+        "cannibal-pirates": {
+            "name": "Pirates Cannibales",
+            "size": 80
+        },
+        "drowned-pirates": {
+            "name": "Pirates Noyés"
+        },
+        "rotting-pirates": {
+            "name": "Pirates Putréfiés"
+        },
+        "strange-villagers": {
+            "name": "Villageois Étranges",
+            "size": 73
+        },
+        "dagon-cultists": {
+            "name": "Adorateurs de Dagon"
+        },
+        "abhorrent-tentacles": {
+            "name": "Tentacules Infâmes"
+        },
+        "tentacles-from-the-deep": {
+            "name": "Tentacules des Abysses"
+        },
+        "pirate-skeletons": {
+            "name": "Squelettes Pirates",
+            "size": 80
+        },
+        "lurker-in-the-deep": {
+            "name": "Rôdeur des Abysses"
+        },
+        "horror-from-the-sea": {
+            "name": "Horreur des Mers"
+        },
+        "aengus": {
+            "name": "Aengus"
+        },
+        "alcina": {
+            "name": "Alcina"
+        },
+        "aleister": {
+            "name": "Aleister"
+        },
+        "chaghatai": {
+            "name": "Djaghataï"
+        },
+        "davor": {
+            "name": "Davor"
+        },
+        "elira": {
+            "name": "Elira"
+        },
+        "gudrun": {
+            "name": "Gudrun"
+        },
+        "hanzi": {
+            "name": "Hanzi"
+        },
+        "kane": {
+            "name": "Kane"
+        },
+        "mhambi": {
+            "name": "Mhambi"
+        },
+        "nafiza": {
+            "name": "Nafiza"
+        },
+        "xyphon": {
+            "name": "Xyphon"
+        },
+        "conan-the-usurper": {
+            "name": "Conan l'Usurpateur",
+            "size": 76
         }
     }
 }

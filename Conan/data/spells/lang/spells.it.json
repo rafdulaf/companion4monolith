@@ -701,8 +701,7 @@
                 "textSize": 151,
                 "textInter": 72
             }        
-        }
-        ,
+        },
         "enthrallment": {
             "title": "Seduzione",
             "text": "Non puoi essere attaccato dai nemici nella tua area fino all'inizio della tuo prossimo turno o attivazione.",
@@ -710,8 +709,7 @@
                 "textSize": 139,
                 "textInter": 77
             }        
-        }
-        ,
+        },
         "eldritch_lance": {
             "title": "Lancia Arcana",
             "text": "Attacca un'unità in linea di vista; tira {dice_red}{dice_orange} e diminuisci di un (1) punto il valore di Aramtura del bersaglio. Se la potenza di attacco è maggiore della difesa, il difensore subisce un danno pari alla differenza dei due valori.",
@@ -719,8 +717,7 @@
                 "textSize": 141,
                 "textInter": 70
             }        
-        }
-        ,
+        },
         "spectral_shroud": {
             "title": "Sudario Spettrale",
             "text": "Piazza 3 segnalini {token_spectral-shroud} su questa carta (o riporta a 3 il valore). Ogni volta che subisci uno o più danni, rimuovi un segnalino {token_spectral-shroud} per evitare di subire quel danno.",
@@ -729,8 +726,7 @@
                 "textInter": 90
             },
             "clarification": "Rimuovere segnalini per evitare i danni (danni dovuti ad attacchi, cadute, indifendibili...) non è opzionale."
-        }
-        ,
+        },
         "protective_circle": {
             "title": "Cerchio Protettivo",
             "text": "I nemici non possono muoversi nella tua area o affettuare attacchi in Mischia fino al tuo prossimo turno o attivazione.",
@@ -738,6 +734,158 @@
                 "textSize": 146,
                 "textInter": 68
             }        
+        },
+        "power" : {
+            "title": "Potenza",
+            "text": "Tutte le unità dell'Overlord attaccano con 1 {dice_orange} aggiuntivo fino alla fine di questo turno dell'Overlord.",
+            "textStyle": {
+                "textSize": 130,
+                "textInter": 95
+            }
+        },
+        "speed" : {
+            "title": "Velocità",
+            "text": "Tutte le unità dell'Overlord ottengono 1 punto movimento aggiuntivo fino alla fine di questo turno dell'Overlord.",
+            "textStyle": {
+                "textSize": 138,
+                "textInter": 76
+            }
+        },
+        "flesh" : {
+            "title": "Carne",
+            "text": "L'Overlord raddoppia i punti rinforzo {token_reinforcement} ottenuti fino alla fine di questo turno dell'Overlord.",
+            "textStyle": {
+                "textSize": 127,
+                "textInter": 88
+            }
+        },
+        "defense" : {
+            "title": "Difesa",
+            "text": "Tutte le unità dell'Overlord aumentano di 1 il proprio valore di Armatura fino all'inizio del prossimo turno dell'Overlord.",
+            "textStyle": {
+                "textSize": 150,
+                "textInter": 76
+            }
+        },
+        "dread" : {
+            "title": "Terrore",
+            "text": "Tutte le unità dell'Overlord ottengono l'abilità Orrore fino all'inizio del prossimo turno dell'Overlord.",
+            "textStyle": {
+                "textSize": 150,
+                "textInter": 76
+            }
+        },
+        "calamity" : {
+            "title": "Calamità",
+            "text": "Tutte le unità dell'Overlord ottengono l'abilità Menagramo fino all'inizio del prossimo turno dell'Overlord.",
+            "textStyle": {
+                "textSize": 150,
+                "textInter": 76
+            }
+        },
+        "death" : {
+            "title": "Morte",
+            "text": "Tutte le unità dell'Overlord ottengono l'abilità Ritorno dall'Aldilà fino all'inizio del prossimo turno dell'Overlord.",
+            "textStyle": {
+                "textSize": 154,
+                "textInter": 76
+            }
+        },
+        "distortion" : {
+            "title": "Distorsione",
+            "text": "Tutte le unità dell'Overlord possono muoversi immediatamente di 1 area. Questo movimento non è influenzato da ostacoli (muri, porte, tendaggi, ecc.), intralcio, dall'abilità Bloccare o dai dislivelli.",
+            "textStyle": {
+                "textSize": 140,
+                "textInter": 72
+            }
+        },
+        "diminish" : {
+            "title": "Indebolimento",
+            "text": "Gli Eroi non possono usare alcuna abilità fino all'inizio del prossimo turno dell'Overlord.",
+            "textStyle": {
+                "textSize": 150,
+                "textInter": 76
+            }
+        },
+        "exhaust" : {
+            "title": "Sfinimento",
+            "text": "Gli Eroi recuperano 1 gemma in meno durante la prossima fase di Atteggiamento degli Eroi.",
+            "textStyle": {
+                "textSize": 154,
+                "textInter": 76
+            }
+        },
+        "energy" : {
+            "title": "Energia",
+            "text": "L'Overlord recupera 5 gemme extra durante la fase di Recupero di questo turno dell'Overlord.",
+            "textStyle": {
+                "textSize": 146,
+                "textInter": 76
+            }
+        },
+        "overload" : {
+            "title": "Sovraccarico",
+            "text": "L'Overlord può attivare 1 tessera aggiuntiva durante la fase di Attivazione di questo turno dell'Overlord.",
+            "textStyle": {
+                "textSize": 148,
+                "textInter": 76
+            }
+        },
+        "infestation": {
+            "title": "Infestazione",
+            "text": "Colloca un segnalino Infestazione {token_infestation} nella tua area o in un'area adiacente a un segnalino Infestazione nella tua linea di vista, ignorando gli ostacoli (muri, porte, tendaggi, ecc.). Massimo 1 segnalino per area.",
+            "textStyle": {
+                "textSize": 136,
+                "textInter": 74
+            }
+        },
+        "arcane_shove": {
+            "title": "Spinta arcana",
+            "text": "Scegli un'unità dell'Overlord nella tua area per ogni gemma già presente nel tuo spazio Attacco in Mischia. Muovi i bersagli di 1 area, rispettando le restrizioni al movimento.",
+            "textStyle": {
+                "textSize": 130,
+                "textInter": 76
+            }
+        },
+        "fangs_of_set": {
+            "title": "Zanne di Set",
+            "text": "Attacca un'unità nella tua linea di vista; tira {dice_red} più un {dice_orange_reroll} aggiuntivo per ogni gemma già presente nel tuo spazio Attacco a Distanza. Se la potenza dell'attacco è superiore alla potenza della difesa, il difensore subisce danni pari alla differenza.",
+            "textStyle": {
+                "textSize": 131,
+                "textInter": 68
+            }
+        },
+        "projection": {
+            "title": "Proiezione",
+            "text": "Colloca il segnalino Invocazione {token_invocation} nella tua area. Poi muoviti in una qualsiasi area del tabellone. Questo movimento non è influenzato da ostacoli (muri, porte, tendaggi, ecc.), intralcio, dall'abilità Bloccare o dai dislivelli. All'inizio del tuo prossimo turno o della tua prossima attivazione, ritorna nell'area con il segnalino {token_invocation} e rimuovilo.",
+            "textStyle": {
+                "textSize": 113,
+                "textInter": 66
+            }
+        },
+        "yags_rage": {
+            "title": "Furia di Yag",
+            "text": "Attacca un'unità nella tua linea di vista; tira {dice_orange}{dice_orange}{dice_orange}. Se la potenza dell'attacco è superiore alla potenza della difesa, il difensore subisce danni pari alla differenza.",
+            "textStyle": {
+                "textSize": 160,
+                "textInter": 60
+            }
+        },
+        "power_of_yag": {
+            "title": "Potere di Yag",
+            "text": "Scegli un altro Eroe nella tua linea di vista. Aggiungi {dice_orange} alla sua prossima azione di Attacco, Guardia o Manipolazione per ogni gemma spesa per lanciare questo incantesimo. Può essere lanciato più volte.",
+            "textStyle": {
+                "textSize": 143,
+                "textInter": 70
+            }
+        },
+        "dagons-embrace": {
+            "title": "Abbraccio di Dagon",
+            "text": "Scegli un'area non acquatica nella tua linea di vista. Ogni Eroe in quell'area deve collocare un segnalino Annegamento {token_drowning} sulla propria scheda Eroe. Colloca un segnalino Acqua {token_water} nell'area, che diventa un'area d'acqua.",
+            "textStyle": {
+                "textSize": 136,
+                "textInter": 73
+            }
         }
     }
 }

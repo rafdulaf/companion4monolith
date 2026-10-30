@@ -61,6 +61,10 @@
             "title": "Tiro di precisione",
             "text": "Quando questo personaggio effettua un attacco a Distanza, il valore dell'armatura del difensore, per questo attacco, è ridotto di 1."
         },
+        "drown": {
+            "title": "Annegare",
+            "text": "Quando attacchi un Eroe in un'area d'acqua e gli infliggi almeno un danno, l'Eroe colloca un segnalino Annegamento {token_drowning} sullo spazio Mischia o sullo spazio Movimento della propria scheda Eroe. Ogni segnalino {token_drowning} riduce di 1 il limite di sforzo di quell'azione. Quando uno dei due limiti di sforzo è ridotto a zero, l'Eroe muore immediatamente. Se l'Eroe sceglie un atteggiamento Cauto in un'area non acquatica, rimuovi tutti i segnalini {token_drowning} dalla sua scheda Eroe."
+        },
         "blocking": {
             "title": "Bloccare",
             "text": "Personaggi nemici che non hanno l'abilità Inafferrabile, non possono uscire dall'area occupata da questo personaggio.",

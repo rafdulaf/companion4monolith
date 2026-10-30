@@ -22,21 +22,21 @@
             "type": "attack",
             "image": "data/skills/img/attack/circular_strike.webp"
         }, {
-            "id": "ambidextrous",
-            "type": "attack",
-            "image": "data/skills/img/attack/ambidextrous.webp"
-        }, {
-            "id": "constriction",
-            "type": "attack",
-            "image": "data/skills/img/attack/constriction.webp"
-        }, {
             "id": "precision_strike",
             "type": "attack",
             "image": "data/skills/img/attack/precision_strike.webp"
         }, {
+            "id": "ambidextrous",
+            "type": "attack",
+            "image": "data/skills/img/attack/ambidextrous.webp"
+        }, {
             "id": "attack_from_beyond",
             "type": "attack",
             "image": "data/skills/img/attack/attack_from_beyond.webp"
+        }, {
+            "id": "constriction",
+            "type": "attack",
+            "image": "data/skills/img/attack/constriction.webp"
         }, {
             "id": "counterattack",
             "type": "attack",
@@ -49,6 +49,11 @@
             "id": "precision_shot",
             "type": "attack",
             "image": "data/skills/img/attack/precision_shot.webp"
+        }, {
+            "id": "drown",
+            "type": "attack",
+            "token": "drowning",
+            "image": "data/skills/img/attack/drown.webp"
         },
 
         {

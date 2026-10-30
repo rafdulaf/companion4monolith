@@ -584,6 +584,106 @@
                 ],
                 "totopic": "https://the-overlord.net/index.php?/topic/119396-mbi-throne-room/"
             }
+        },
+        
+        "Beach": {
+            "description": {
+                "title": "Spiaggia",
+                "rules": [
+                    {
+                        "title": "Acqua",
+                        "description": "Le unità senza l'abilità Nuotare che entrano in un'area d'acqua muoiono immediatamente."
+                    },
+                    {
+                        "title": "Sotto il ponte",
+                        "description": "Queste aree sono considerate adiacenti e separate da un unico confine. Per determinare l'occupazione delle aree, non includere l'area del ponte soprastante."
+                    },
+                    {
+                        "title": "Relitto sommerso",
+                        "description": "È possibile entrare o uscire solo attraverso l'area del Relitto arenato o l'area d'acqua sottostante."
+                    },
+                    {
+                        "title": "Relitto arenato",
+                        "description": "Un'unità può muoversi dall'area del Relitto arenato a un'area di terra adiacente come se fossero separate da un confine. L'unità tira {dice_red}{dice_red} per i danni da caduta. Se possiede Saltare, tira invece {dice_red}. Un'unità con Arrampicarsi può salire o scendere in quest'area eseguendo una Manipolazione semplice con difficoltà 2, seguita da un normale Movimento (Eroe), oppure spendendo 1 punto movimento aggiuntivo (unità dell'Overlord). Se l'Eroe fallisce, rimane nell'area di partenza e tira per i danni da caduta come indicato sopra."
+                    },
+                    {
+                        "title": "Cima della collina/Ponte",
+                        "description": "Un'unità può muoversi da un'area Cima della collina/Ponte a un'area di terra adiacente come se fossero separate da un confine. L'unità tira {dice_red}{dice_red} per i danni da caduta. Se possiede Saltare, tira invece {dice_red}."
+                    },
+                    {
+                        "title": "Bordi della scogliera",
+                        "description": "Un'unità può muoversi da un'area Bordo della scogliera a un'area di terra adiacente come se fossero separate da un confine. L'unità tira {dice_red}{dice_red}{dice_red} per i danni da caduta. Se possiede Saltare, tira invece {dice_red}{dice_red}."
+                    }
+                ],                
+                "totopic": "TODO"
+            }
+        },
+    
+        "Tortage": {
+            "description": {
+                "title": "Tortage",
+                "rules": [
+                    {
+                        "title": "Muro di pietra",
+                        "description": "Non è possibile usare Spacca Muri su questo muro di pietra."
+                    },
+                    {
+                        "title": "Acqua",
+                        "description": "Le unità senza l'abilità Nuotare che entrano in un'area d'acqua muoiono immediatamente."
+                    }
+                ],
+                "totopic": "TODO"
+            }
+        },
+    
+        "Tower-Of-The-Elephant": {
+            "description": {
+                "title": "La Torre dell'Elefante",
+                "rules": [
+                    {
+                        "title": "",
+                        "description": "Questo tabellone rappresenta i tre livelli superiori della Torre dell'Elefante e l'area del giardino al piano terra che circonda la torre. Le tre sale della torre sono separate da muri solidi e non sono adiacenti tra loro; l'unico modo per passare da un livello all'altro è attraverso il mini-tabellone della Scala d'Argento."
+                    },
+                    {
+                        "title": "Porta dello stregone - Livello 1",
+                        "description": "Queste aree sono adiacenti."
+                    },
+                    {
+                        "title": "Porta dell'elefante - Livello 2",
+                        "description": "Queste aree sono adiacenti."
+                    },
+                    {
+                        "title": "Porta del ragno - Livello 3",
+                        "description": "Queste aree sono adiacenti."
+                    },
+                    {
+                        "title": "Balcone:",
+                        "description": "Consulta le regole dello scenario per il movimento tra il balcone e le aree del giardino."
+                    },
+                    {
+                        "title": "Scala d'Argento - Area",
+                        "description": "Quest'area rappresenta il mini-tabellone della Scala d'Argento. Non è possibile collocarvi miniature."
+                    },
+                    {
+                        "title": "Scala d'Argento - Tabellone",
+                        "description": "Questo tabellone rappresenta la scala a chiocciola al centro della Torre dell'Elefante. Le aree della Scala d'Argento hanno linea di vista solo sulle aree adiacenti della Scala d'Argento. Un'unità con Saltare può effettuare un salto con difficoltà 2 per superare un'area adiacente della Scala d'Argento. Le unità con Volare non possono attraversare la ringhiera dorata della Scala d'Argento. Ogni area della Scala d'Argento può contenere fino a 2 miniature, indipendentemente dalle dimensioni delle loro basi, prima di essere considerata occupata, ma mai più di 2 miniature."
+                    }
+                ],
+                "totopic": "TODO"
+            }
+        },
+        
+        "Lotus-Den": {
+            "description": {
+                "title": "Antro del Loto",
+                "rules": [
+                    {
+                        "title": "Muri",
+                        "description": "Tutti i muri sono di pietra e non possono essere distrutti usando Spacca Muri."
+                    }
+                ],
+                "totopic": "TODO"
+            }
         }
     },
 

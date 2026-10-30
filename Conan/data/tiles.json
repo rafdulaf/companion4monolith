@@ -7042,7 +7042,777 @@
             "image_zoom": 100,
             "model": "enraged-bull", "modelType": "animal",
             "origins": ["shadowsoverluxur"]
-        }
+        },
         
+        {
+            "id": "yara",
+            
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "1",
+            "attacktype": "contact",
+            "dices": { "0": "yellowreroll", "1": "yellowreroll", "2": "none", "3": "none" },
+            "skills": { "0": "magic/spell_caster", "1": "defense/protected", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+            
+            "image": "data/tiles/img/yara.webp",
+            "imageHD": "data/tiles/img/yara_hd.webp",
+            "image_location": {"x":53, "y":54},
+            "image_zoom": 60,
+            "model": "yara",
+            "origins": ["zamora"]
+        },
+        
+        {
+            "id": "high-priest",
+            
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "1",
+            "attacktype": "ranged",
+            "dices": { "0": "orangereroll", "1": "orangereroll", "2": "none", "3": "none" },
+            "skills": { "0": "magic/spell_caster", "1": "attack/attack_from_beyond", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+            
+            "image": "data/tiles/img/high-priest.webp",
+            "imageHD": "data/tiles/img/high-priest_hd.webp",
+            "image_location": {"x":53, "y":52},
+            "image_zoom": 98,
+            "model": "high-priest",
+            "origins": ["zamora"]
+        },
+        
+        {
+            "id": "yag-kosha",
+            
+            "colors": ["gray"],
+            "movement": "1",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "yellow", "1": "none", "2": "none", "3": "none" },
+            "skills": { "0": "magic/spell_caster", "1": "miscellaneous/horror", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+             
+             "image": "data/tiles/img/yag-kosha.webp",
+             "image_location": {"x":54, "y":51},
+             "image_zoom": 153,
+             "model": "yag-kosha",
+             "origins": ["zamora"]
+        },
+        
+        {
+            "id": "spawn-of-the-spider-god",
+            
+            "colors": ["gray"],
+            "movement": "4",
+            "defense": "3",
+            "attacktype": "ranged",
+            "dices": { "0": "redreroll", "1": "redreroll", "2": "none", "3": "none" },
+            "skills": { "0": "miscellaneous/horror", "1": "attack/precision_shot", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+             
+            "image": "data/tiles/img/spawn-of-the-spider-god.webp",
+            "image_location": {"x":31, "y":56},
+            "image_zoom": 209,
+            "model": "spawn-of-the-spider-god",
+            "origins": ["zamora"]
+        },
+        
+        {
+            "id": "perfumed-fop",
+            
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "0",
+            "attacktype": "contact",
+            "dices": { "0": "none", "1": "none", "2": "none", "3": "none" },
+            "skills": { "0": "miscellaneous/support", "1": "none", "2": "none", "3": "none" },
+             
+            "image": "data/tiles/img/khemsa.webp",
+            "imageHD": "data/tiles/img/khemsa_hd.webp",
+            "image_location": {"x":52, "y":49},
+            "image_zoom": 95,
+            "model": "khemsa",
+            "origins": ["zamora"]
+        },
+
+        {
+            "id": "dancer",
+            
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "0",
+            "attacktype": "contact",
+            "dices": { "0": "none", "1": "none", "2": "none", "3": "none" },
+            "skills": { "0": "movement/evasive", "1": "none", "2": "none", "3": "none" },
+             
+            "image": "data/tiles/img/gitara.webp",
+            "imageHD": "data/tiles/img/gitara_hd.webp",
+            "image_flip": true,
+            "image_location": {"x":50, "y":48},
+            "image_zoom": 87,
+            "model": "gitara",
+            "origins": ["zamora"]
+        },
+
+        {
+            "id": "conan-the-rogue",
+            
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "red", "1": "red", "2": "red", "3": "none" },
+            "skills": { "0": "movement/leap", "1": "movement/climb", "2": "none", "3": "none" },
+             
+            "image": "data/heroes/img/conan-wanderer.webp",
+            "imageHD": "data/heroes/img/conan-wanderer_hd.webp",
+            "image_flip": true,
+            "image_location": {"x":54, "y":54},
+            "image_zoom": 110,
+            "model": "conan-wanderer",
+            "origins": ["zamora"],
+            
+            "count": 2
+        },
+        
+        {
+            "id": "hunting-spider",
+            
+            "colors": ["gray"],
+            "movement": "4",
+            "defense": "3",
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "orange", "2": "yellow", "3": "none" },
+            "skills": { "0": "none", "1": "none", "2": "none", "3": "none" },
+            "reinforcement": "3",
+
+            "quote": {
+                "author": {
+                    "name": "Robert E. Howard"
+                }
+            },
+
+            "image": "data/tiles/img/giant-spider.webp",
+            "imageHD": "data/tiles/img/giant-spider_hd.webp",
+            "image_flip": true,
+            "image_location": {"x":50, "y":43},
+            "image_zoom": 92,
+            "model": "giant-spider",
+            "origins": ["zamora"]
+        },
+        
+        {
+            "id": "zamorian-guards",
+
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "yellowreroll", "1": "yellowreroll", "2": "none", "3": "none" },
+            "skills": { "0": "defense/untouchable", "1": "attack/reach", "2": "none", "3": "none" },
+            "reinforcement": "1",
+
+            "image": "data/tiles/img/bossonian-guards.webp",
+            "imageHD": "data/tiles/img/bossonian-guards_hd.webp",
+            "image_flip": true,
+            "image_location": {"x":51, "y":54},
+            "image_zoom": 122,
+            "model": "bossonian-guards",
+            "origins": ["zamora"]
+        },
+        
+        {
+            "id": "lions",
+            
+            "colors": ["gray"],
+            "movement": "4",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "red", "1": "red", "2": "none", "3": "none" },
+            "skills": { "0": "movement/leap", "1": "movement/climb", "2": "none", "3": "none" },
+            "reinforcement": "2",
+            
+            "image": "data/tiles/img/lions.webp",
+            "image_location": {"x":25, "y":53},
+            "image_zoom": 183,
+            "model": "lions",
+            "origins": ["zamora"]
+        },
+        
+        {
+            "id": "brutes",
+            
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "2", 
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "yellow", "2": "none", "3": "none" },
+            "skills": { "0": "movement/blocking", "1": "attack/counterattack", "2": "none", "3": "none" },
+            "reinforcement": "1",
+
+            "image": "data/tiles/img/brutes.webp",
+            "image_location": {"x":53, "y":51},
+            "image_zoom": 104,
+            "model": "brutes",
+            "origins": ["zamora"]
+        },
+        
+        {
+            "id": "spider-god-cultits",
+            
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "1", 
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "yellowreroll", "2": "none", "3": "none" },
+            "skills": { "0": "defense/untouchable", "1": "defense/sacrifice", "2": "none", "3": "none" },
+            "reinforcement": "1",
+
+            "image": "data/tiles/img/spider-god-cultits.webp",
+            "image_location": {"x":51, "y":44},
+            "image_zoom": 102,
+            "model": "spider-god-cultits",
+            "origins": ["zamora"]
+        },
+
+        {
+            "id": "black-hand-assassins",
+            
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "1", 
+            "attacktype": "contact",
+            "dices": { "0": "red", "1": "yellow", "2": "none", "3": "none" },
+            "skills": { "0": "attack/precision_strike", "1": "movement/evasive", "2": "none", "3": "none" },
+            "reinforcement": "2",
+
+            "image": "data/tiles/img/black-hand-assassins.webp",
+            "image_location": {"x":50, "y":55},
+            "image_zoom": 112,
+            "model": "black-hand-assassins",
+            "origins": ["zamora"]
+        },
+        
+        {
+            "id": "valeria-of-the-red-brotherhood",
+
+            "colors": ["gray"],
+            "movement": "4",
+            "defense": "2", 
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "orange", "2": "none", "3": "none" },
+            "skills": { "0": "movement/evasive", "1": "attack/counterattack", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/valeria-of-the-red-brotherhood.webp",
+            "imageHD": "data/tiles/img/valeria-of-the-red-brotherhood_hd.webp",
+            "image_location": {"x":49, "y":53},
+            "image_zoom": 121,
+            "model": "valeria-of-the-red-brotherhood",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "strom",
+
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "2", 
+            "attacktype": "contact",
+            "dices": { "0": "red", "1": "red", "2": "none", "3": "none" },
+            "skills": { "0": "miscellaneous/support", "1": "defense/protected", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/strom.webp",
+            "imageHD": "data/tiles/img/strom_hd.webp",
+            "image_location": {"x":52, "y":56},
+            "image_zoom": 87,
+            "model": "strom",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "captain-ophelia",
+
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "1", 
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "orange", "2": "none", "3": "none" },
+            "skills": { "0": "attack/reach", "1": "defense/untouchable", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/captain-ophelia.webp",
+            "imageHD": "data/tiles/img/captain-ophelia_hd.webp",
+            "image_location": {"x":62, "y":50},
+            "image_zoom": 157,
+            "model": "captain-ophelia",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "red-silas",
+
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "3", 
+            "attacktype": "ranged",
+            "dices": { "0": "redreroll", "1": "orangereroll", "2": "none", "3": "none" },
+            "skills": { "0": "miscellaneous/concentration", "1": "attack/precision_shot", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/red-silas.webp",
+            "imageHD": "data/tiles/img/red-silas_hd.webp",
+            "image_location": {"x":52, "y":53},
+            "image_zoom": 122,
+            "model": "red-silas",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "malacar",
+
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "2", 
+            "attacktype": "ranged",
+            "dices": { "0": "yellowreroll", "1": "yellowreroll", "2": "none", "3": "none" },
+            "skills": { "0": "magic/spell_caster", "1": "defense/protected", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/malacar.webp",
+            "imageHD": "data/tiles/img/malacar_hd.webp",
+            "image_flip": "true",
+            "image_location": {"x":62, "y":52},
+            "image_zoom": 87,
+            "model": "malacar",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "cannibal-pirates",
+
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "1", 
+            "attacktype": "contact",
+            "dices": { "0": "orangereroll", "1": "none", "2": "none", "3": "none" },
+            "skills": { "0": "movement/climb", "1": "movement/swimming", "2": "none", "3": "none" },
+            "reinforcement": "1",
+
+            "image": "data/tiles/img/cannibal-pirates.webp",
+            "image_flip": true,
+            "image_location": {"x":51, "y":55},
+            "image_zoom": 115,
+            "model": "cannibal-pirates",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "drowned-pirates",
+
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "2", 
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "yellow", "2": "none", "3": "none" },
+            "skills": { "0": "attack/drown", "1": "movement/swimming", "2": "none", "3": "none" },
+            "reinforcement": "2",
+
+            "image": "data/tiles/img/drowned-pirates.webp",
+            "image_flip": true,
+            "image_location": {"x":49, "y":53},
+            "image_zoom": 107,
+            "model": "drowned-pirates",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "rotting-pirates",
+
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "1", 
+            "attacktype": "contact",
+            "dices": { "0": "yellow", "1": "yellow", "2": "none", "3": "none" },
+            "skills": { "0": "attack/attack_from_beyond", "1": "miscellaneous/horror", "2": "none", "3": "none" },
+            "reinforcement": "2",
+
+            "image": "data/tiles/img/drowned-pirates.webp",
+            "image_flip": true,
+            "image_location": {"x":49, "y":53},
+            "image_zoom": 107,
+            "model": "drowned-pirates",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "strange-villagers",
+
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "1", 
+            "attacktype": "contact",
+            "dices": { "0": "yellow", "1": "yellow", "2": "none", "3": "none" },
+            "skills": { "0": "movement/swimming", "1": "none", "2": "none", "3": "none" },
+            "reinforcement": "1",
+
+            "image": "data/tiles/img/dagon-cultists.webp",
+            "image_location": {"x":55, "y":51},
+            "image_zoom": 103,
+            "model": "dagon-cultists",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "dagon-cultists",
+
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "1", 
+            "attacktype": "ranged",
+            "dices": { "0": "yellow", "1": "yellow", "2": "none", "3": "none" },
+            "skills": { "0": "attack/elite_shooter", "1": "movement/swimming", "2": "magic/spell_caster", "3": "none" },
+            "reinforcement": "1",
+
+            "image": "data/tiles/img/dagon-cultists.webp",
+            "image_location": {"x":55, "y":51},
+            "image_zoom": 103,
+            "model": "dagon-cultists",
+            "origins": ["tortage"]
+        },
+        
+        {
+            "id": "abhorrent-tentacles",
+            
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "1", 
+            "attacktype": "contact",
+            "dices": { "0": "yellowreroll", "1": "yellow", "2": "none", "3": "none" },
+            "skills": { "0": "movement/climb", "1": "none", "2": "none", "3": "none" },
+            "reinforcement": "1",
+
+            "image": "data/tiles/img/tentacles.webp",
+            "imageHD": "data/tiles/img/tentacles_hd.webp",
+            "image_location": {"x":67, "y":59},
+            "image_zoom": 50,
+            "model": "tentacles",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "tentacles-from-the-deep",
+            
+            "colors": ["blue", "red"],
+            "movement": "3",
+            "defense": "0", 
+            "attacktype": "contact",
+            "dices": { "0": "yellowreroll", "1": "none", "2": "none", "3": "none" },
+            "skills": { "0": "movement/intangible", "1": "attack/drown", "2": "none", "3": "none" },
+            "reinforcement": "1",
+
+            "image": "data/tiles/img/tentacles.webp",
+            "imageHD": "data/tiles/img/tentacles_hd.webp",
+            "image_location": {"x":67, "y":59},
+            "image_zoom": 50,
+            "model": "tentacles",
+            "origins": ["tortage"]
+        },
+        
+        {
+            "id": "pirate-skeletons",
+            
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "1",
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "none", "2": "none", "3": "none" },
+            "skills": { "0": "defense/untouchable", "1": "none", "2": "none", "3": "none" },
+            "reinforcement": "1",
+    
+            "image": "data/tiles/img/skeletons.webp",
+            "imageHD": "data/tiles/img/skeletons_hd.webp",
+            "image_location": {"x":64, "y":50},
+            "image_zoom": 123,
+            "model": "skeletons",
+            "origins": ["tortage"]
+        },
+        
+        {
+            "id": "lurker-in-the-deep",
+            
+            "colors": ["gray"],
+            "movement": "1",
+            "defense": "4",
+            "attacktype": "contact",
+            "dices": { "0": "redreroll", "1": "red", "2": "red", "3": "none" },
+            "skills": { "0": "attack/drown", "1": "miscellaneous/horror", "2": "none", "3": "none" },
+    
+            "image": "data/tiles/img/thaug.webp",
+            "imageHD": "data/tiles/img/thaug_hd.webp",
+            "image_location": {"x":37, "y":50},
+            "image_zoom": 276,
+            "model": "thaug",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "horror-from-the-sea",
+            
+            "colors": ["gray"],
+            "movement": "1",
+            "defense": "6",
+            "attacktype": "contact",
+            "dices": { "0": "redreroll", "1": "redreroll", "2": "none", "3": "none" },
+            "skills": { "0": "miscellaneous/jinx", "1": "miscellaneous/fascination", "2": "none", "3": "none" },
+
+            "image": "data/tiles/img/thaug.webp",
+            "imageHD": "data/tiles/img/thaug_hd.webp",
+            "image_location": {"x":37, "y":50},
+            "image_zoom": 276,
+            "model": "thaug",
+            "origins": ["tortage"]
+        },
+        
+        {
+            "id": "aengus",
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "redreroll", "1": "redreroll", "2": "none", "3": "none" },
+            "skills": { "0": "attack/constriction", "1": "movement/climb", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+    
+            "image": "data/tiles/img/aengus.webp",
+            "imageHD": "data/tiles/img/aengus_hd.webp",
+            "image_flip": true,
+            "image_location": {"x":44, "y":56},
+            "image_zoom": 111,
+            "model": "aengus",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "alcina",
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "2",
+            "attacktype": "ranged",
+            "dices": { "0": "orangereroll", "1": "yellowreroll", "2": "none", "3": "none" },
+            "skills": { "0": "defense/untouchable", "1": "magic/spell_caster", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/alcina.webp",
+            "imageHD": "data/tiles/img/alcina_hd.webp",
+            "image_location": {"x":55, "y":52},
+            "image_zoom": 132,
+            "model": "aengus",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "aleister",
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "1",
+            "attacktype": "contact",
+            "dices": { "0": "yellow", "1": "yellow", "2": "none", "3": "none" },
+            "skills": { "0": "miscellaneous/jinx", "1": "defense/protected", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/aleister.webp",
+            "imageHD": "data/tiles/img/aleister_hd.webp",
+            "image_location": {"x":60, "y":50},
+            "image_zoom": 131,
+            "model": "aleister",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "chaghatai",
+            "colors": ["gray"],
+            "movement": "6",
+            "defense": "3",
+            "attacktype": "both2",
+            "dices": { "0": "redreroll", "1": "redreroll", "2": "none", "3": "none" },
+            "dices2": { "0": "red", "1": "red", "2": "none", "3": "none" },
+            "skills": { "0": "movement/evasive", "1": "none", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/chaghatai.webp",
+            "imageHD": "data/tiles/img/chaghatai_hd.webp",
+            "image_location": {"x":50, "y":54},
+            "image_zoom": 153,
+            "model": "chaghatai",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "davor",
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "yellowreroll", "2": "none", "3": "none" },
+            "skills": { "0": "defense/sacrifice", "1": "magic/spell_caster", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/davor.webp",
+            "imageHD": "data/tiles/img/davor_hd.webp",
+            "image_flip": true,
+            "image_location": {"x":65, "y":52},
+            "image_zoom": 106,
+            "model": "davor",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "elira",
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "redreroll", "1": "none", "2": "none", "3": "none" },
+            "skills": { "0": "movement/feline_grace", "1": "magic/spell_caster", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/elira.webp",
+            "imageHD": "data/tiles/img/elira_hd.webp",
+            "image_flip": true,
+            "image_location": {"x":49, "y":50},
+            "image_zoom": 102,
+            "model": "elira",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "gudrun",
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "orangereroll", "1": "orangereroll", "2": "none", "3": "none" },
+            "skills": { "0": "attack/precision_strike", "1": "movement/leap", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/gudrun.webp",
+            "imageHD": "data/tiles/img/gudrun_hd.webp",
+            "image_location": {"x":56, "y":49},
+            "image_zoom": 137,
+            "model": "gudrun",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "hanzi",
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "yellowreroll", "2": "yellow", "3": "none" },
+            "skills": { "0": "attack/counterattack", "1": "movement/feline_grace", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/hanzi.webp",
+            "imageHD": "data/tiles/img/hanzi_hd.webp",
+            "image_location": {"x":59, "y":51},
+            "image_zoom": 112,
+            "model": "hanzi",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "kane",
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "3",
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "orange", "2": "none", "3": "none" },
+            "skills": { "0": "movement/leap", "1": "movement/swimming", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/kane.webp",
+            "imageHD": "data/tiles/img/kane_hd.webp",
+            "image_location": {"x":47, "y":52},
+            "image_zoom": 113,
+            "model": "kane",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "mhambi",
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "red", "1": "orangereroll", "2": "none", "3": "none" },
+            "skills": { "0": "miscellaneous/support", "1": "attack/reach", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/mhambi.webp",
+            "imageHD": "data/tiles/img/mhambi_hd.webp",
+            "image_location": {"x":50, "y":57},
+            "image_zoom": 114,
+            "model": "mhambi",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "nafiza",
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "1",
+            "attacktype": "contact",
+            "dices": { "0": "red", "1": "red", "2": "none", "3": "none" },
+            "skills": { "0": "attack/precision_strike", "1": "movement/intangible", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/nafiza.webp",
+            "imageHD": "data/tiles/img/nafiza_hd.webp",
+            "image_location": {"x":65, "y":53},
+            "image_zoom": 106,
+            "model": "nafiza",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "xyphon",
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "2",
+            "attacktype": "both2",
+            "dices": { "0": "orange", "1": "orange", "2": "none", "3": "none" },
+            "dices2": { "0": "yellowreroll", "1": "none", "2": "none", "3": "none" },
+            "skills": { "0": "magic/spell_caster", "1": "none", "2": "none", "3": "none" },
+            "tokens": [ {} ],
+
+            "image": "data/tiles/img/xyphon.webp",
+            "imageHD": "data/tiles/img/xyphon_hd.webp",
+            "image_flip": true,
+            "image_location": {"x":48, "y":55},
+            "image_zoom": 109,
+            "model": "xyphon",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "conan-the-usurper",
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "3",
+            "attacktype": "contact",
+            "dices": { "0": "redreroll", "1": "redreroll", "2": "none", "3": "none" },
+            "skills": { "0": "miscellaneous/support", "1": "defense/protected", "2": "none", "3": "none" },
+
+            "image": "data/tiles/img/conan-the-usurper.webp",
+            "imageHD": "data/tiles/img/conan-the-usurper_hd.webp",
+            "image_location": {"x":48, "y":57},
+            "image_zoom": 113,
+            "model": "conan-the-usurper",
+            "origins": ["conan-the-usurper"]
+        }
     ]
 }

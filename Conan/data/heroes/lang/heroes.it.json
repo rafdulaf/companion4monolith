@@ -507,6 +507,116 @@
         },
         "vasha": {
             "name": "Vasha"
+        },
+        "yara": {
+            "name": "Yara"
+        },
+        "spirit-of-yag-kosha": {
+            "name": "Spirito di Yag-Kosha",
+            "nameSize": 38
+        },
+        "sakarah": {
+            "name": "Sakarah"
+        },
+        "razavi": {
+            "name": "Razavi"
+        },
+        "natohk": {
+            "name": "Natohk"
+        },
+        "valeria-of-the-red-brotherhood": {
+            "name": "Valeria",
+            "nameSize": 38,
+            "subname": "della Confraternita Rossa",
+            "subnameSize": 54
+        },
+        "strom": {
+            "name": "Strom"
+        },
+        "captain-ophelia": {
+            "name": "Capitano Ophelia"
+        },
+        "red-silas": {
+            "name": "Silas il Rosso"
+        },
+        "malacar": {
+            "name": "Malacar"
+        },
+        "aengus": {
+            "name": "Aengus",
+            "nameSize": 37,
+            "subname": ", dalle colline",
+            "subnameSize": 48
+        },
+        "alcina": {
+            "name": "Alcina",
+            "nameSize": 37,
+            "subname": ", da terre sconosciute",
+            "subnameSize": 48
+        },
+        "aleister": {
+            "name": "Aleister",
+            "nameSize": 37,
+            "subname": ", dalle terre civilizzate",
+            "subnameSize": 48
+        },
+        "chaghatai": {
+            "name": "Djaghataï",
+            "nameSize": 37,
+            "subname": ", dalle steppe",
+            "subnameSize": 44
+        },
+        "davor": {
+            "name": "Davor",
+            "nameSize": 37,
+            "subname": ", dal sangue di Jhebbal Sag",
+            "subnameSize": 48
+        },
+        "elira": {
+            "name": "Elira",
+            "nameSize": 37,
+            "subname": ", dal sangue di un demone",
+            "subnameSize": 48
+        },
+        "gudrun": {
+            "name": "Gudrun",
+            "nameSize": 37,
+            "subname": ", dal Nord",
+            "subnameSize": 48
+        },
+        "hanzi": {
+            "name": "Hanzi",
+            "nameSize": 37,
+            "subname": ", dalle strade",
+            "subnameSize": 48
+        },
+        "kane": {
+            "name": "Kane",
+            "nameSize": 37,
+            "subname": ", dalla marea insanguinata",
+            "subnameSize": 48
+        },
+        "mhambi": {
+            "name": "Mhambi",
+            "nameSize": 37,
+            "subname": ", dalle terre selvagge",
+            "subnameSize": 48
+        },
+        "nafiza": {
+            "name": "Nafiza",
+            "nameSize": 37,
+            "subname": ", dalle ombre",
+            "subnameSize": 48
+        },
+        "xyphon": {
+            "name": "Xyphon",
+            "nameSize": 37,
+            "subname": ", dal sangue di Acheron",
+            "subnameSize": 48
+        },
+        "conan-the-usurper": {
+            "name": "Conan l'Usurpatore",
+            "nameSize": 37
         }
     }
 }

@@ -509,6 +509,102 @@
         },
         "alchemist-s-staff": {
             "title": "Bastone dell'Alchimista"
-        }        
+        },
+        "heart-of-the-elephant": {
+            "title": "Cuore dell'Elefante",
+            "text": "\n\n\n\nRecupera 3 {gem_blue} extra\ndurante la fase di Atteggiamento.",
+            "textStyle": {
+                "textSize": 89,
+                "textInter": 76
+            }
+        },
+        "lotus-powder": {
+            "title": "Polvere di loto",
+            "text": "Colloca 3 {gem_red} su questa carta.\nPuoi eseguire una Manipolazione semplice per collocare un {gem_red} in un'area adiacente. Tutte le unità in quell'area o che vi entrano subiscono 1 danno non difendibile.\nRimuovi il {gem_red} all'inizio del prossimo turno degli Eroi.",
+            "textStyle": {
+                "textSize": 89,
+                "textInter": 72
+            }
+        },
+        "grappling-hook": {
+            "title": "Rampino",
+            "text": "Può essere usato solo contro bersagli nella tua area o in aree adiacenti in linea di vista.",
+            "textStyle": {
+                "textSize": 84,
+                "textInter": 70
+            }
+        },
+        "hook": {
+            "title": "Uncino",
+            "text": "Ignora la penalità agli\nattacchi senz'armi.\n\n\n\n\n\n\n"
+        },
+        "boarding-pike": {
+            "title": "Picca da abbordaggio"
+        },
+        "runic-axe": {
+            "title": "Ascia runica"
+        },
+        "cimmerian-boots": {
+            "title": "Stivali cimmeri"
+        },
+        "coin-bag": {
+            "title": "Borsa di monete",
+            "text": "\nScarta e colloca questa carta su una tessera dell'Overlord. La prossima attivazione di quella tessera è sprecata.",
+            "textStyle": {
+                "textSize": 95,
+                "textInter": 70
+            }
+        },
+        "eye-patch": {
+            "title": "Benda sull'occhio"
+        },
+        "falcon": {
+            "title": "Falco"
+        },
+        "fresh-meat": {
+            "title": "Carne fresca"
+        },
+        "hand-of-acheron": {
+            "title": "Mano di Acheron",
+            "text": "Colloca {gem_red}{gem_red} su questa carta. Un Eroe con l'abilità Mago può usare queste gemme per lanciare incantesimi. Durante la fase Iniziale, riporta entrambe le gemme sulla carta."
+        },
+        "hooded-cloak": {
+            "title": "Mantello con cappuccio",
+            "text": "\n\nScarta per ottenere Inafferrabile fino alla fine del turno degli Eroi.",
+            "textStyle": {
+                "textSize": 92,
+                "textInter": 80
+            }
+        },
+        "hyrkanian-bow": {
+            "title": "Arco hyrkaniano"
+        },
+        "ritual-knife": {
+            "title": "Coltello rituale",
+            "text": "Scarta dopo aver usato quest'arma durante un Attacco per recuperare un numero di gemme pari ai danni inflitti.",
+            "textStyle": {
+                "textSize": 81,
+                "textInter": 63
+            }
+        },
+        "serpent": {
+            "title": "Serpente",
+            "text": "Scarta per attaccare un'unità nella tua area; tira {dice_red_reroll}. L'unità subisce danni non difendibili.",
+            "textStyle": {
+                "textSize": 103,
+                "textInter": 73
+            }
+        },
+        "war-horn": {
+            "title": "Corno da guerra"
+        },
+        "assassins-cloak": {
+            "title": "Mantello dell'assassino",
+            "text": "Scarta per aggiungere {dice_red_reroll}{dice_red_reroll} al tuo prossimo Attacco.",
+            "textStyle": {
+                "textSize": 86,
+                "textInter": 70
+            }
+        }
     }
 }
