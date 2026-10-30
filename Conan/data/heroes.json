@@ -3168,6 +3168,682 @@
             "image_location": { "x": "4", "y": "51" },
             "model": "vasha",
             "origins": ["shadowsoverluxur"]
+        },
+        
+        {
+            "id": "yara",
+            "class": [{ "type": "sorcerer" }],
+
+            "gems": 10,
+            "encumbrance": [8, 5, 7],
+
+            "melee": { "dice": "yellow", "exertion": 4 },
+            "ranged": { "dice": "yellow", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 2 },
+            "manipulation": { "dice": "red", "exertion": 4 },
+
+            "skills": [
+                { "id": "protected", "exertion": 4 },
+                { "id": "concentration", "exertion": 5 },
+                { "id": "leadership" },
+                { "id": "spell_caster" }
+            ],
+
+            "image": "data/tiles/img/yara.webp",
+            "imageHD": "data/tiles/img/yara_hd.webp",
+            "image_zoom": "127",
+            "image_location": { "x": "9", "y": "62" },
+            "model": "yara",
+            "origins": ["zamora"]
+        },
+        
+        {
+            "id": "spirit-of-yag-kosha",
+            "class": [{ "type": "sorcerer", "not-recommanded": true }],
+    
+            "gems": 16,
+            "encumbrance": [10],
+    
+            "melee": { "dice": "yellow", "exertion": 2 },
+            "ranged": { "dice": "yellow", "exertion": 2 },
+            "defense": { "dice": "redreroll" },
+            "movement": { "base": 0, "exertion": 2 },
+            "manipulation": { "dice": "orange", "exertion": 2 },
+    
+            "skills": [
+                { "id": "untouchable", "exertion": 5 },
+                { "id": "spell_caster", "exertion": 5 },
+                { "id": "support", "exertion": 5 }
+            ],
+    
+            "image": "data/tiles/img/yag-kosha.webp",
+            "image_zoom": "95",
+            "image_location": { "x": "4", "y": "50" },
+            "model": "yag-kosha",
+            "origins": ["zamora"]
+        },
+        
+        {
+            "id": "sakarah",
+            "class": [{ "type": "sorcerer" }],
+            
+            "gems": 10,
+            "encumbrance": [8, 6, 8],
+            
+            "melee": { "dice": "yellowreroll", "exertion": 4 },
+            "ranged": { "dice": "orangereroll", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 3 },
+            "manipulation": { "dice": "orange", "exertion": 4 },
+
+            "skills": [
+                { "id": "evasive", "exertion": 6 },
+                { "id": "concentration", "exertion": 6 },
+                { "id": "jinx", "exertion": 6 },
+                { "id": "untouchable"},
+                { "id": "spell_caster" }
+            ],
+
+            "image": "data/tiles/img/high-priest.webp",
+            "imageHD": "data/tiles/img/high-priest_hd.webp",
+            "image_zoom": "109",
+            "image_location": { "x": "1", "y": "51" },
+            "model": "high-priest",
+            "origins": ["zamora"]
+        },
+        
+        {
+            "id": "razavi",
+            "class": [{ "type": "warrior" }],
+
+            "gems": 11,
+            "encumbrance": [12, 8, 10],
+
+            "melee": { "dice": "red", "exertion": 5 },
+            "ranged": { "dice": "yellow", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 3 },
+            "manipulation": { "dice": "yellowreroll", "exertion": 3 },
+
+            "skills": [
+                { "id": "ambidextrous", "exertion": 6 },
+                { "id": "wall_wrecker", "exertion": 6 },
+                { "id": "bodyguard", "exertion": 7 },
+                { "id": "circular_strike", "exertion": 8 }
+            ],
+
+            "image": "data/tiles/img/brutes.webp",
+            "imageHD": "data/tiles/img/brutes_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "113",
+            "image_location": { "x": "4", "y": "54" },
+            "model": "brutes",
+            "origins": ["zamora"]
+        },
+        
+        {
+            "id": "natohk",
+            "class": [{ "type": "sorcerer" }],
+
+            "gems": 11,
+            "encumbrance": [7, 6, 7],
+
+            "melee": { "dice": "orangereroll", "exertion": 4 },
+            "ranged": { "dice": "yellow", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 4 },
+            "manipulation": { "dice": "yellowreroll", "exertion": 4 },
+
+            "skills": [
+                { "id": "leap", "exertion": 6 },
+                { "id": "ambidextrous" },
+                { "id": "support" },
+                { "id": "leadership" },
+                { "id": "spell_caster" }
+            ],
+
+            "image": "data/tiles/img/natohk.webp",
+            "imageHD": "data/tiles/img/natohk_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "90",
+            "image_location": { "x": "8.5", "y": "52" },
+            "model": "natohk",
+            "origins": ["zamora"]
+        },
+
+        {
+            "id": "valeria-of-the-red-brotherhood",
+            "class": [{ "type": "rogue" }],
+
+            "gems": 11,
+            "encumbrance": [10, 6, 8],
+
+            "melee": { "dice": "orange", "exertion": 5 },
+            "ranged": { "dice": "yellow", "exertion": 4 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 3, "exertion": 4 },
+            "manipulation": { "dice": "orange", "exertion": 4 },
+
+            "skills": [
+                { "id": "swimming", "exertion": 5 },
+                { "id": "leap", "exertion": 5 },
+                { "id": "climb", "exertion": 5 },
+                { "id": "precision_strike", "exertion": 6 },
+                { "id": "concentration" },
+                { "id": "lock_picking" }
+            ],
+
+            "image": "data/tiles/img/valeria-of-the-red-brotherhood.webp",
+            "imageHD": "data/tiles/img/valeria-of-the-red-brotherhood_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "151",
+            "image_location": { "x": "-12", "y": "76" },
+            "model": "valeria-of-the-red-brotherhood",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "strom",
+            "class": [{ "type": "mercenary" }],
+
+            "gems": 10,
+            "encumbrance": [10, 7, 9],
+
+            "melee": { "dice": "orangereroll", "exertion": 4 },
+            "ranged": { "dice": "yellow", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 5 },
+            "manipulation": { "dice": "red", "exertion": 3 },
+
+            "skills": [
+                { "id": "ambidextrous", "exertion": 5 },
+                { "id": "feline_grace", "exertion": 6 },
+                { "id": "leap", "exertion": 6 },
+                { "id": "swimming", "exertion": 7 },
+                { "id": "untouchable", "exertion": 8 }
+            ],
+
+            "image": "data/tiles/img/strom.webp",
+            "imageHD": "data/tiles/img/strom_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "138",
+            "image_location": { "x": "1", "y": "66" },
+            "model": "strom",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "captain-ophelia",
+            "class": [{ "type": "mercenary" }],
+
+            "gems": 10,
+            "encumbrance": [10, 7, 8],
+
+            "melee": { "dice": "orange", "exertion": 4 },
+            "ranged": { "dice": "yellowreroll", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 3 },
+            "manipulation": { "dice": "orange", "exertion": 3 },
+
+            "skills": [
+                { "id": "swimming", "exertion": 5 },
+                { "id": "climb", "exertion": 5 },
+                { "id": "leap", "exertion": 6 },
+                { "id": "counterattack", "exertion": 7 },
+                { "id": "leadership" },
+                { "id": "support" }
+            ],
+
+            "image": "data/tiles/img/captain-ophelia.webp",
+            "imageHD": "data/tiles/img/captain-ophelia_hd.webp",
+            "image_zoom": "134",
+            "image_location": { "x": "-14", "y": "63" },
+            "model": "captain-ophelia",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "red-silas",
+            "class": [{ "type": "warrior" }],
+
+            "gems": 10,
+            "encumbrance": [10, 8, 10],
+
+            "melee": { "dice": "red", "exertion": 4 },
+            "ranged": { "dice": "red", "exertion": 2 },
+            "defense": { "dice": "yellowreroll" },
+            "movement": { "base": 2, "exertion": 3 },
+            "manipulation": { "dice": "yellow", "exertion": 4 },
+
+            "skills": [
+                { "id": "swimming", "exertion": 6 },
+                { "id": "climb", "exertion": 6 },
+                { "id": "leap", "exertion": 7 },
+                { "id": "leadership" },
+                { "id": "circular_strike" }
+            ],
+
+            "image": "data/tiles/img/red-silas.webp",
+            "imageHD": "data/tiles/img/red-silas_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "142",
+            "image_location": { "x": "-10", "y": "64" },
+            "model": "red-silas",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "malacar",
+            "class": [{ "type": "sorcerer" }],
+
+            "gems": 10,
+            "encumbrance": [8, 6, 8],
+
+            "melee": { "dice": "yellowreroll", "exertion": 4 },
+            "ranged": { "dice": "yellowreroll", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 2 },
+            "manipulation": { "dice": "orange", "exertion": 3 },
+
+            "skills": [
+                { "id": "swimming", "exertion": 6 },
+                { "id": "spell_caster", "exertion": 7 },
+                { "id": "attack_from_beyond" },
+                { "id": "leadership" }
+            ],
+
+            "image": "data/tiles/img/malacar.webp",
+            "imageHD": "data/tiles/img/malacar_hd.webp",
+            "image_zoom": "136",
+            "image_location": { "x": "1", "y": "67" },
+            "model": "malacar",
+            "origins": ["tortage"]
+        },
+        
+        {
+            "id": "aengus",
+            "class": [{ "type": "warrior" }],
+    
+            "gems": 11,
+            "encumbrance": [12, 8, 10],
+    
+            "melee": { "dice": "red", "exertion": 4 },
+            "ranged": { "dice": "orange", "exertion": 4 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 4 },
+            "manipulation": { "dice": "orange", "exertion": 3 },
+    
+            "skills": [
+                { "id": "constriction", "exertion": 5 },
+                { "id": "leap", "exertion": 8 },
+                { "id": "wall_wrecker", "exertion": 8 },
+                { "id": "climb", "exertion": 9 },
+                { "id": "circular_strike" }
+            ],
+    
+            "image": "data/tiles/img/aengus.webp",
+            "imageHD": "data/tiles/img/aengus_hd.webp",
+            "image_zoom": "135",
+            "image_location": { "x": "6", "y": "59" },
+            "model": "aengus",
+            "origins": ["origins"]
+        },
+
+        {
+            "id": "alcina",
+            "class": [{ "type": "sorcerer" }],
+        
+            "gems": 10,
+            "encumbrance": [8, 6, 8],
+        
+            "melee": { "dice": "yellow", "exertion": 4 },
+            "ranged": { "dice": "yellow", "exertion": 4 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 3 },
+            "manipulation": { "dice": "orange", "exertion": 4 },
+        
+            "skills": [
+                { "id": "feline_grace", "exertion": 4 },
+                { "id": "leap", "exertion": 5 },
+                { "id": "spell_caster", "exertion": 7 },
+                { "id": "concentration", "exertion": 8 }
+            ],
+        
+            "image": "data/tiles/img/alcina.webp",
+            "imageHD": "data/tiles/img/alcina_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "134",
+            "image_location": { "x": "-6", "y": "62" },
+            "model": "alcina",
+            "origins": ["origins"]
+        },
+
+        {
+            "id": "aleister",
+            "class": [{ "type": "rogue" }],
+    
+            "gems": 9,
+            "encumbrance": [9, 8, 9],
+    
+            "melee": { "dice": "yellow", "exertion": 4 },
+            "ranged": { "dice": "orangereroll", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 3 },
+            "manipulation": { "dice": "orangereroll", "exertion": 5 },
+    
+            "skills": [
+                { "id": "concentration", "exertion": 5 },
+                { "id": "lock_picking", "exertion": 5 },
+                { "id": "protected", "exertion": 6 },
+                { "id": "support", "exertion": 7 },
+                { "id": "alchemy" },
+                { "id": "leadership" }
+            ],
+    
+            "image": "data/tiles/img/aleister.webp",
+            "imageHD": "data/tiles/img/aleister_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "119",
+            "image_location": { "x": "-13", "y": "56" },
+            "model": "aleister",
+            "origins": ["origins"]
+        },
+
+        {
+            "id": "chaghatai",
+            "class": [{ "type": "mercenary" }],
+    
+            "gems": 10,
+            "encumbrance": [10, 8, 9],
+    
+            "melee": { "dice": "orange", "exertion": 3 },
+            "ranged": { "dice": "red", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 3, "exertion": 3 },
+            "manipulation": { "dice": "orange", "exertion": 3 },
+    
+            "skills": [
+                { "id": "feline_grace", "exertion": 6 },
+                { "id": "counterattack", "exertion": 6 },
+                { "id": "precision_shot", "exertion": 7 },
+                { "id": "untouchable", "exertion": 8 },
+                { "id": "elite_shooter" }
+            ],
+    
+            "image": "data/tiles/img/chaghatai.webp",
+            "imageHD": "data/tiles/img/chaghatai_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "122",
+            "image_location": { "x": "-10", "y": "66" },
+            "model": "chaghatai",
+            "origins": ["origins"]
+        },
+
+        {
+            "id": "davor",
+            "class": [{ "type": "sorcerer" }],
+    
+            "gems": 10,
+            "encumbrance": [10, 8, 9],
+    
+            "melee": { "dice": "yellowreroll", "exertion": 3 },
+            "ranged": { "dice": "yellow", "exertion": 4 },
+            "defense": { "dice": "orangereroll" },
+            "movement": { "base": 2, "exertion": 4 },
+            "manipulation": { "dice": "orange", "exertion": 3 },
+    
+            "skills": [
+                { "id": "spell_caster", "exertion": 5 },
+                { "id": "leap", "exertion": 6 },
+                { "id": "swimming", "exertion": 6 },
+                { "id": "climb", "exertion": 7 },
+                { "id": "sacrifice" },
+                { "id": "leadership" }
+            ],
+    
+            "image": "data/tiles/img/davor.webp",
+            "imageHD": "data/tiles/img/davor_hd.webp",
+            "image_zoom": "130",
+            "image_location": { "x": "-4", "y": "57" },
+            "model": "davor",
+            "origins": ["origins"]
+        },
+
+        {
+            "id": "elira",
+            "class": [{ "type": "sorcerer" }],
+    
+            "gems": 10,
+            "encumbrance": [8, 6, 8],
+    
+            "melee": { "dice": "orange", "exertion": 3 },
+            "ranged": { "dice": "yellow", "exertion": 4 },
+            "defense": { "dice": "yellow" },
+            "movement": { "base": 3, "exertion": 4 },
+            "manipulation": { "dice": "orange", "exertion": 3 },
+    
+            "skills": [
+                { "id": "web_projection", "exertion": 2 },
+                { "id": "fascination", "exertion": 3 },
+                { "id": "spell_caster", "exertion": 5 },
+                { "id": "untouchable", "exertion": 6 },
+                { "id": "climb", "exertion": 6 },
+                { "id": "swimming", "exertion": 7 }
+            ],
+    
+            "image": "data/tiles/img/elira.webp",
+            "imageHD": "data/tiles/img/elira_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "126",
+            "image_location": { "x": "-12", "y": "58" },
+            "model": "elira",
+            "origins": ["origins"]
+        },
+
+        {
+            "id": "gudrun",
+            "class": [{ "type": "mercenary" }],
+    
+            "gems": 10,
+            "encumbrance": [10, 9, 10],
+    
+            "melee": { "dice": "orangereroll", "exertion": 4 },
+            "ranged": { "dice": "orange", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 3, "exertion": 3 },
+            "manipulation": { "dice": "orange", "exertion": 3 },
+    
+            "skills": [
+                { "id": "bodyguard", "exertion": 6 },
+                { "id": "leap", "exertion": 7 },
+                { "id": "climb", "exertion": 7 },
+                { "id": "ambidextrous", "exertion": 7 }
+            ],
+    
+            "image": "data/tiles/img/gudrun.webp",
+            "imageHD": "data/tiles/img/gudrun_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "142",
+            "image_location": { "x": "-15", "y": "47" },
+            "model": "gudrun",
+            "origins": ["origins"]
+        },
+
+        {
+            "id": "hanzi",
+            "class": [{ "type": "rogue" }],
+    
+            "gems": 10,
+            "encumbrance": [10, 8, 9],
+    
+            "melee": { "dice": "orange", "exertion": 4 },
+            "ranged": { "dice": "orangereroll", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 3, "exertion": 4 },
+            "manipulation": { "dice": "red", "exertion": 3 },
+    
+            "skills": [
+                { "id": "evasive", "exertion": 5 },
+                { "id": "precision_strike", "exertion": 5 },
+                { "id": "leap", "exertion": 8 },
+                { "id": "climb", "exertion": 8 },
+                { "id": "attack_from_beyond" },
+                { "id": "lock_picking" }
+            ],
+    
+            "image": "data/tiles/img/hanzi.webp",
+            "imageHD": "data/tiles/img/hanzi_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "136",
+            "image_location": { "x": "-4", "y": "59" },
+            "model": "hanzi",
+            "origins": ["origins"]
+        },
+
+        {
+            "id": "kane",
+            "class": [{ "type": "mercenary" }],
+    
+            "gems": 10,
+            "encumbrance": [9, 7, 8],
+    
+            "melee": { "dice": "orange", "exertion": 4 },
+            "ranged": { "dice": "yellow", "exertion": 3 },
+            "defense": { "dice": "orangereroll" },
+            "movement": { "base": 2, "exertion": 3 },
+            "manipulation": { "dice": "orange", "exertion": 3 },
+    
+            "skills": [
+                { "id": "leap", "exertion": 6 },
+                { "id": "precision_strike", "exertion": 6 },
+                { "id": "ambidextrous", "exertion": 6 },
+                { "id": "counterattack", "exertion": 7 },
+                { "id": "swimming", "exertion": 8 }
+            ],
+    
+            "image": "data/tiles/img/kane.webp",
+            "imageHD": "data/tiles/img/kane_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "146",
+            "image_location": { "x": "0", "y": "60" },
+            "model": "kane",
+            "origins": ["origins"]
+        },
+
+        {
+            "id": "mhambi",
+            "class": [{ "type": "warrior" }],
+    
+            "gems": 11,
+            "encumbrance": [11, 9, 11],
+    
+            "melee": { "dice": "redreroll", "exertion": 3 },
+            "ranged": { "dice": "orange", "exertion": 4 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 3 },
+            "manipulation": { "dice": "yellow", "exertion": 4 },
+    
+            "skills": [
+                { "id": "wall_wrecker", "exertion": 6 },
+                { "id": "reach", "exertion": 7 },
+                { "id": "leap", "exertion": 8 },
+                { "id": "climb", "exertion": 9 }
+            ],
+    
+            "image": "data/tiles/img/mhambi.webp",
+            "imageHD": "data/tiles/img/mhambi_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "144",
+            "image_location": { "x": "-7", "y": "70" },
+            "model": "mhambi",
+            "origins": ["origins"]
+        },
+
+        {
+            "id": "nafiza",
+            "class": [{ "type": "rogue" }],
+    
+            "gems": 11,
+            "encumbrance": [8, 6],
+    
+            "melee": { "dice": "orangereroll", "exertion": 4 },
+            "ranged": { "dice": "orange", "exertion": 3 },
+            "defense": { "dice": "yellowreroll" },
+            "movement": { "base": 1, "exertion": 4 },
+            "manipulation": { "dice": "red", "exertion": 4 },
+    
+            "skills": [
+                { "id": "intangible", "exertion": 4 },
+                { "id": "precision_strike", "exertion": 5 },
+                { "id": "concentration", "exertion": 5 },
+                { "id": "poison" }
+            ],
+    
+            "image": "data/tiles/img/nafiza.webp",
+            "imageHD": "data/tiles/img/nafiza_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "145",
+            "image_location": { "x": "-8", "y": "63" },
+            "model": "nafiza",
+            "origins": ["origins"]
+        },
+
+        {
+            "id": "xyphon",
+            "class": [{ "type": "sorcerer" }],
+    
+            "gems": 10,
+            "encumbrance": [9, 8, 9],
+    
+            "melee": { "dice": "yellow", "exertion": 5 },
+            "ranged": { "dice": "yellow", "exertion": 3 },
+            "defense": { "dice": "yellow" },
+            "movement": { "base": 2, "exertion": 2 },
+            "manipulation": { "dice": "orangereroll", "exertion": 3 },
+    
+            "skills": [
+                { "id": "alchemy", "exertion": 5 },
+                { "id": "protected", "exertion": 6 },
+                { "id": "spell_caster", "exertion": 8 },
+                { "id": "support", "exertion": 8 },
+                { "id": "leadership" }
+            ],
+    
+            "image": "data/tiles/img/xyphon.webp",
+            "imageHD": "data/tiles/img/xyphon_hd.webp",
+            "image_zoom": "146",
+            "image_location": { "x": "-4", "y": "70" },
+            "model": "xyphon",
+            "origins": ["origins"]
+        },
+
+        {
+            "id": "conan-the-usurper",
+            "class": [{ "type": "warrior" }],
+            
+            "gems": 10,
+            "encumbrance": [10, 8, 10],
+
+            "melee": { "dice": "red", "exertion": 4 },
+            "ranged": { "dice": "orange", "exertion": 5 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 3 },
+            "manipulation": { "dice": "orange", "exertion": 3 },
+
+            "skills": [
+                { "id": "blocking", "exertion": 6 },
+                { "id": "support", "exertion": 8 },
+                { "id": "protected", "exertion": 8 },
+                { "id": "leadership" }
+            ],
+
+            "image": "data/tiles/img/conan-the-usurper.webp",
+            "imageHD": "data/tiles/img/conan-the-usurper_hd.webp",
+            "image_zoom": "80",
+            "image_location": { "x": "7.5", "y": "50" },
+            "model": "conan-the-usurper",
+            "origins": ["conan-the-usurper"]
         }
     ]
 }

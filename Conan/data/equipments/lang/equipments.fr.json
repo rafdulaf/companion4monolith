@@ -517,6 +517,102 @@
         },
         "alchemist-s-staff": {
             "title": "Bâton d'Alchimiste"
+        },
+        "heart-of-the-elephant": {
+            "title": "Heart of the Elephant",
+            "text": "\n\n\n\nRécupérez 3 {gem_blue} supplémentaires\nlors de la phase de Déclaration\nde l’état des Héros.",
+            "textStyle": {
+                "textSize": 89,
+                "textInter": 76
+            }
+        },
+        "lotus-powder": {
+            "title": "Poudre de Lotus",
+            "text": "Placez 3 {gem_red} sur cette carte. Vous pouvez placer une {gem_red} dans une zone adjacente, avec une Manipulation simple. Toutes les unités dans cette zone ou y entrant subissent 1 dégât inévitable. Défaussez la {gem_red} au début du tour suivant des Héros.",
+            "textStyle": {
+                "textSize": 89,
+                "textInter": 76
+            }
+        },
+        "grappling-hook": {
+            "title": "Grappin",
+            "text": "Ne peut être utilisé que sur des cibles dans votre zone ou une zone adjacente en ligne de vue.",
+            "textStyle": {
+                "textSize": 84,
+                "textInter": 70
+            }
+        },
+        "hook": {
+            "title": "Crochet",
+            "text": "          Ignorez la pénalité\n        d’Attaque à mains nues.\n\n\n\n\n\n\n"
+        },
+        "boarding-pike": {
+            "title": "Pique d'Abordage"
+        },
+        "runic-axe": {
+            "title": "Hache Runique"
+        },
+        "cimmerian-boots": {
+            "title": "Bottes cimmériennes"
+        },
+        "coin-bag": {
+            "title": "Sac de pièces",
+            "text": "\nDéfaussez cette carte pour la placer sur une tuile de l’Overlord. La prochaine activation de cette tuile est perdue.",
+            "textStyle": {
+                "textSize": 95,
+                "textInter": 70
+            }
+        },
+        "eye-patch": {
+            "title": "Cache-oeil"
+        },
+        "falcon": {
+            "title": "Faucon"
+        },
+        "fresh-meat": {
+            "title": "Viande fraîche"
+        },
+        "hand-of-acheron": {
+            "title": "Main d’Acheron",
+            "text": "Placez {gem_red}{gem_red} sur cette carte.\nUn Héros avec la compétence Lanceur de sort peut utiliser ces gemmes pour lancer des sorts. Au début du tour des Héros, replacez-les sur la carte."
+        },
+        "hooded-cloak": {
+            "title": "Capuche",
+            "text": "\n\nDéfaussez cette carte pour gagner la compétence Insaisissable jusqu’à la fin du tour des Héros.",
+            "textStyle": {
+                "textSize": 92,
+                "textInter": 80
+            }
+        },
+        "hyrkanian-bow": {
+            "title": "Arc hyrkanien"
+        },
+        "ritual-knife": {
+            "title": "Poignard rituel",
+            "text": "Défaussez cette carte après une Attaque avec cette arme, pour récupérer autant de gemmes que de dégâts que vous avez causés.",
+            "textStyle": {
+                "textSize": 81,
+                "textInter": 63
+            }
+        },
+        "serpent": {
+            "title": "Serpent",
+            "text": "Défaussez cette carte pour attaquer une unité dans votre zone ; lancez {dice_red_reroll}. Les dégâts sont inévitables.",
+            "textStyle": {
+                "textSize": 103,
+                "textInter": 73
+            }
+        },
+        "war-horn": {
+            "title": "Cor de guerre"
+        },
+        "assassins-cloak": {
+            "title": "Cape d’assassin",
+            "text": "Défaussez cette carte pour ajouter {dice_red_reroll}{dice_red_reroll} à votre prochaine Attaque.",
+            "textStyle": {
+                "textSize": 86,
+                "textInter": 70
+            }
         }
     }
 }

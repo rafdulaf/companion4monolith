@@ -509,6 +509,102 @@
         },
         "alchemist-s-staff": {
             "title": "Bastone dell'Alchimista"
-        }        
+        },
+        "heart-of-the-elephant": {
+            "title": "TODO TRANSLATE Heart of the Elephant",
+            "text": "TODO TRANSLATE \n\n\n\nRecover 3 extra {gem_blue}\nduring the Stance phase.",
+            "textStyle": {
+                "textSize": 89,
+                "textInter": 76
+            }
+        },
+        "lotus-powder": {
+            "title": "TODO TRANSLATE Lotus Powder",
+            "text": "TODO TRANSLATE Place 3 {gem_red} on this card.\n You may perform a simple Manipulation to place a {gem_red} in an adjacent area. All units in that \narea or entering that area suffer 1 unavoidable damage. \nDiscard the {gem_red} at the beginning of the Heroes’ next turn.",
+            "textStyle": {
+                "textSize": 89,
+                "textInter": 72
+            }
+        },
+        "grappling-hook": {
+            "title": "TODO TRANSLATE Grappling Hook",
+            "text": "TODO TRANSLATE Can only be used against targets in your area or adjacent areas with line of sight.",
+            "textStyle": {
+                "textSize": 84,
+                "textInter": 70
+            }
+        },
+        "hook": {
+            "title": "TODO TRANSLATE Hook",
+            "text": "TODO TRANSLATE        Ignore the Unarmed\n          Attack penalty.\n\n\n\n\n\n\n"
+        },
+        "boarding-pike": {
+            "title": "TODO TRANSLATE Boarding Pike"
+        },
+        "runic-axe": {
+            "title": "TODO TRANSLATE Runic Axe"
+        },
+        "cimmerian-boots": {
+            "title": "TODO TRANSLATE Cimmerian Boots"
+        },
+        "coin-bag": {
+            "title": "TODO TRANSLATE Coin Bag",
+            "text": "TODO TRANSLATE \nDiscard and place this card on an Overlord’s tile. That tile’s next activation is wasted.",
+            "textStyle": {
+                "textSize": 95,
+                "textInter": 70
+            }
+        },
+        "eye-patch": {
+            "title": "TODO TRANSLATE Eye Patch"
+        },
+        "falcon": {
+            "title": "TODO TRANSLATE Falcon"
+        },
+        "fresh-meat": {
+            "title": "TODO TRANSLATE Fresh Meat"
+        },
+        "hand-of-acheron": {
+            "title": "TODO TRANSLATE Hand of Acheron",
+            "text": "TODO TRANSLATE Place {gem_red}{gem_red} on this card. A Hero with Spell Caster may use these gems to cast spells. During the Start phase, move both gems back to the card."
+        },
+        "hooded-cloak": {
+            "title": "TODO TRANSLATE Hooded Cloak",
+            "text": "TODO TRANSLATE \n\nDiscard to gain Evasive until the end of the Heroes’ turn.",
+            "textStyle": {
+                "textSize": 92,
+                "textInter": 80
+            }
+        },
+        "hyrkanian-bow": {
+            "title": "TODO TRANSLATE Hyrkanian Bow"
+        },
+        "ritual-knife": {
+            "title": "TODO TRANSLATE Ritual Knife",
+            "text": "TODO TRANSLATE Discard after using this weapon during an Attack to recover gems equal to the damage caused.",
+            "textStyle": {
+                "textSize": 81,
+                "textInter": 63
+            }
+        },
+        "serpent": {
+            "title": "TODO TRANSLATE Serpent",
+            "text": "TODO TRANSLATE Discard to attack a unit in your area; roll {dice_red_reroll}. The unit suffers unavoidable damage.",
+            "textStyle": {
+                "textSize": 103,
+                "textInter": 73
+            }
+        },
+        "war-horn": {
+            "title": "TODO TRANSLATE War Horn"
+        },
+        "assassins-cloak": {
+            "title": "TODO TRANSLATE Assassin's Cloak",
+            "text": "TODO TRANSLATE Discard to add {dice_red_reroll}{dice_red_reroll} to your next Attack.",
+            "textStyle": {
+                "textSize": 86,
+                "textInter": 70
+            }
+        }
     }
 }
