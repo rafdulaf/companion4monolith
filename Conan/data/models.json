@@ -2244,6 +2244,19 @@
             "origins": ["zamora"],
             "count": 5,
             "forum": null
+        },
+        
+        {
+            "id": "brutes",
+            "thumb": "data/models/img/brutes_sd.webp",
+            "images": ["data/models/img/brutes_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["zamora"],
+            "count": 5,
+            "forum": null
         }
     ]
 }
