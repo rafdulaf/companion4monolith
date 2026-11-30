@@ -118,6 +118,10 @@
     direction: ltr;
 }
 
+.sheet.herosheet div.skillline.nopenalty {
+    margin-right: 5%;
+}
+
 .sheet.herosheet div.skillline > * {
     display: inline-block;
     position: relative;

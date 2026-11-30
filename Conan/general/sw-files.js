@@ -2079,6 +2079,8 @@ const urlsToCache = [
 	"studio/hero_sheet/img/background_layer_1-gray.webp",
 	"studio/hero_sheet/img/background_layer_1-none-hd.webp",
 	"studio/hero_sheet/img/background_layer_1-none.webp",
+	"studio/hero_sheet/img/background_layer_3-nopenalty.webp",
+	"studio/hero_sheet/img/background_layer_3-nopenaltyhd.webp",
 	"studio/hero_sheet/img/background_layer_3.webp",
 	"studio/hero_sheet/img/background_layer_3hd.webp",
 	"studio/hero_sheet/img/dice_none.webp",

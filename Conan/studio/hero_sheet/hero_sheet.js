@@ -54,6 +54,7 @@ var HeroSheet = mergeObject(StudioItem, {
 
     _cardCode: function(sheet, printPurpose) {
         var code = "<div class=\"herosheet sheet\">";
+        var noPenalty = sheet.movement.base === 0;
 
         sheet.back = sheet.back || "gray";
 
@@ -68,8 +69,8 @@ var HeroSheet = mergeObject(StudioItem, {
         }
 
         code += "<picture class=\"background-l3\">"
-                    + "<source media=\"print\" srcset=\"studio/hero_sheet/img/background_layer_3hd.webp?version=" + Version + "\"/>"
-                    + "<img src=\"studio/hero_sheet/img/background_layer_3.webp?version=" + Version + "\"/>"
+                    + "<source media=\"print\" srcset=\"studio/hero_sheet/img/background_layer_3" + (noPenalty ? "-nopenalty" : "") + "hd.webp?version=" + Version + "\"/>"
+                    + "<img src=\"studio/hero_sheet/img/background_layer_3" + (noPenalty ? "-nopenalty" : "") + ".webp?version=" + Version + "\"/>"
                 + "</picture>";
 
         if (sheet.name)
@@ -81,7 +82,7 @@ var HeroSheet = mergeObject(StudioItem, {
             code += "<div class=\"gem\">" + sheet.gem + "</div>";
         }
 
-        code += "<div class=\"skillline\">";
+        code += "<div class=\"skillline" + (noPenalty ? " nopenalty" : "") + "\">";
         if (sheet.encumbrance)
         {
             code += "<img class=\"background-encumbrance\" src=\"studio/hero_sheet/img/weight.webp?version=" + Version + "\"/>";
@@ -102,8 +103,11 @@ var HeroSheet = mergeObject(StudioItem, {
                 code += "</div>";
             }
 
-            code += "<div class=\"encumbrance_movement-1\">" + sheet.encumbrance_movement[0] + "</div>";
-            code += "<div class=\"encumbrance_movement-2\">" + sheet.encumbrance_movement[1] + "</div>";
+            if (sheet.movement.base > 0)
+            {
+                code += "<div class=\"encumbrance_movement-1\">" + (sheet.encumbrance_movement[0] == null ? "" : sheet.encumbrance_movement[0]) + "</div>";
+                code += "<div class=\"encumbrance_movement-2\">" + (sheet.encumbrance_movement[1] == null ? "" : sheet.encumbrance_movement[1]) + "</div>";
+            }
         }
         code += "</div>";
 
@@ -192,7 +196,7 @@ var HeroSheet = mergeObject(StudioItem, {
                     + "</div>"
                     + "<div class='carac movement'>"
                         + "<input type=\"number\" min=\"1\" max=\"9\" step=\"1\" maxlength=\"1\" id=\"hscaracmovementexertion\" name=\"sheetmovementexertion\" autocomplete=\"off\" placeholder=\"" + HeroSheet._i18n.caracPh + "\" onkeyup=\"HeroSheet._preview();\" onchange=\"HeroSheet._preview();\"/>"
-                        + "<input type=\"number\" min=\"1\" max=\"9\" step=\"1\" maxlength=\"1\" id=\"hscaracmovement\" name=\"sheetmovement\" autocomplete=\"off\" placeholder=\"" + HeroSheet._i18n.caracPh + "\" onkeyup=\"HeroSheet._preview();\" onchange=\"HeroSheet._preview();\"/>"
+                        + "<input type=\"number\" min=\"0\" max=\"9\" step=\"1\" maxlength=\"1\" id=\"hscaracmovement\" name=\"sheetmovement\" autocomplete=\"off\" placeholder=\"" + HeroSheet._i18n.caracPh + "\" onkeyup=\"HeroSheet._preview();\" onchange=\"HeroSheet._preview();\"/>"
                     + "</div>"
                     + "<div class='carac manipulation'>"
                         + "<input type=\"number\" min=\"1\" max=\"9\" step=\"1\" maxlength=\"1\" id=\"hscaracmanipulationexertion\" name=\"sheetmanipulationexertion\" autocomplete=\"off\" placeholder=\"" + HeroSheet._i18n.caracPh + "\" onkeyup=\"HeroSheet._preview();\" onchange=\"HeroSheet._preview();\"/>"
@@ -368,7 +372,10 @@ var HeroSheet = mergeObject(StudioItem, {
             imagerotation: $(".dialog input[name=sheetimagerotation]")[0].value || "0",
             gem: parseInt($(".dialog input[name=sheetgems]")[0].value || 0),
             encumbrance: parseInt($(".dialog input[name=sheetencumbrance]")[0].value),
-            encumbrance_movement: [parseInt($(".dialog input[name=sheetencumbrancemov1]")[0].value),parseInt($(".dialog input[name=sheetencumbrancemov2]")[0].value)],
+            encumbrance_movement: [
+                $(".dialog input[name=sheetencumbrancemov1]")[0].value ? parseInt($(".dialog input[name=sheetencumbrancemov1]")[0].value) : null,
+                $(".dialog input[name=sheetencumbrancemov2]")[0].value ? parseInt($(".dialog input[name=sheetencumbrancemov2]")[0].value) : null
+            ],
             melee: { "dice": $(".dialog select[name=sheetmeleedice]")[0].value, "exertion": parseInt($(".dialog input[name=sheetmeleeexertion]")[0].value || 0) },
             ranged: { "dice": $(".dialog select[name=sheetrangeddice]")[0].value, "exertion": parseInt($(".dialog input[name=sheetrangedexertion]")[0].value || 0) },
             defense: { "dice": $(".dialog select[name=sheetdefensedice]")[0].value },
@@ -393,8 +400,8 @@ var HeroSheet = mergeObject(StudioItem, {
         $(".dialog input[name=sheetimagerotation]")[0].value = sheet.imagerotation;
         $(".dialog input[name=sheetgems]")[0].value = sheet.gem;
         $(".dialog input[name=sheetencumbrance]")[0].value = sheet.encumbrance;
-        $(".dialog input[name=sheetencumbrancemov1]")[0].value = sheet.encumbrance_movement[0];
-        $(".dialog input[name=sheetencumbrancemov2]")[0].value = sheet.encumbrance_movement[1];
+        $(".dialog input[name=sheetencumbrancemov1]")[0].value = sheet.encumbrance_movement[0] || "";
+        $(".dialog input[name=sheetencumbrancemov2]")[0].value = sheet.encumbrance_movement[1] || "";
         $(".dialog select[name=sheetmeleedice]")[0].value = sheet.melee.dice; $(".dialog select[name=sheetmeleedice]").attr("data-value",sheet.melee.dice);
         $(".dialog input[name=sheetmeleeexertion]")[0].value = sheet.melee.exertion;
         $(".dialog select[name=sheetrangeddice]")[0].value = sheet.ranged.dice; $(".dialog select[name=sheetrangeddice]").attr("data-value",sheet.ranged.dice);
@@ -425,12 +432,12 @@ var HeroSheet = mergeObject(StudioItem, {
             $(".dialog input[name=sheetgems]").parent().addClass("error");
             errors++;
         }
-        if (!sheet.encumbrance || !sheet.encumbrance_movement[0] || !sheet.encumbrance_movement[1])
+        if (!sheet.encumbrance || (sheet.movement.base > 0 && (!sheet.encumbrance_movement[0] || !sheet.encumbrance_movement[1])))
         {
             $(".dialog input[name=sheetencumbrance]").parent().parent().addClass("error");
             errors++;
         }
-        if (!sheet.melee.exertion || !sheet.ranged.exertion || !sheet.movement.base || !sheet.movement.exertion || !sheet.manipulation.exertion)
+        if (!sheet.melee.exertion || !sheet.ranged.exertion || !sheet.movement.exertion || !sheet.manipulation.exertion)
         {
             $(".dialog .field.caracs").addClass("error");
             errors++;
