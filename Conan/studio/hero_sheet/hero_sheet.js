@@ -74,7 +74,7 @@ var HeroSheet = mergeObject(StudioItem, {
 
         if (sheet.name)
         {
-            code += "<div class=\"name\">" + sheet.name + (sheet.subname ? "<span style='font-size: " + (sheet.subnameSize || "60") + "%'>" + sheet.subname + "</span>" : " ") + "</div>";
+            code += "<div class=\"name\" style=\"font-size: " + (sheet.nameSize == null ? "42" : sheet.nameSize) + "%\">" + sheet.name + (sheet.subname ? "<span style='font-size: " + (sheet.subnameSize || "60") + "%'>" + sheet.subname + "</span>" : " ") + "</div>";
         }
         if (sheet.gem)
         {
@@ -143,9 +143,15 @@ var HeroSheet = mergeObject(StudioItem, {
                     + "<label for=\"hsname\">" + HeroSheet._i18n.name + "</label>"
                     + "<input id=\"hsname\" spellcheck='false' name=\"sheetname\" autocomplete=\"off\" placeholder=\"" + HeroSheet._i18n.namePh + "\" onkeyup=\"HeroSheet._preview();\" onchange=\"HeroSheet._preview();\"/>"
                     + "<input id=\"hssubname\" spellcheck='false' name=\"sheetsubname\" autocomplete=\"off\" placeholder=\"" + HeroSheet._i18n.subnamePh + "\" onkeyup=\"HeroSheet._preview();\" onchange=\"HeroSheet._preview();\"/>"
-                    + "<div class=\"field namesize\">"
-                        + "<label for=\"hsnamesize\">" + HeroSheet._i18n.namesize + "</label>"
-                        + "<input id=\"hsnamesize\" name=\"sheetnamesize\" type=\"number\" autocomplete=\"off\" placeholder=\"" + HeroSheet._i18n.namesizePh + "\" onkeyup=\"HeroSheet._preview();\" onchange=\"HeroSheet._preview();\"/>"
+                    + "<div class=\"sizes\">"
+                        + "<div class=\"field namesize\">"
+                            + "<label for=\"hsmainnamesize\">" + HeroSheet._i18n.namesize + "</label>"
+                            + "<input id=\"hsmainnamesize\" name=\"sheetmainnamesize\" type=\"number\" autocomplete=\"off\" placeholder=\"" + HeroSheet._i18n.namesizePh + "\" onkeyup=\"HeroSheet._preview();\" onchange=\"HeroSheet._preview();\"/>"
+                        + "</div>"
+                        + "<div class=\"field namesize\">"
+                            + "<label for=\"hsnamesize\">" + HeroSheet._i18n.namesize + "</label>"
+                            + "<input id=\"hsnamesize\" name=\"sheetnamesize\" type=\"number\" autocomplete=\"off\" placeholder=\"" + HeroSheet._i18n.namesizePh + "\" onkeyup=\"HeroSheet._preview();\" onchange=\"HeroSheet._preview();\"/>"
+                        + "</div>"
                     + "</div>"
                 + "</div>"
                 + "<div class=\"field color\">"
@@ -274,6 +280,7 @@ var HeroSheet = mergeObject(StudioItem, {
         sheet = sheet || {
             id: Math.random(),
             name: "",
+            nameSize: 42,
             subname: "",
             subnameSize: 60,
             back: "gray",
@@ -351,6 +358,7 @@ var HeroSheet = mergeObject(StudioItem, {
         return {
             id: $(".dialog input[name=sheetpos]")[0].value,
             name: $(".dialog input[name=sheetname]")[0].value,
+            nameSize: $(".dialog input[name=sheetmainnamesize]")[0].value || "42",
             subname: $(".dialog input[name=sheetsubname]")[0].value,
             subnameSize: $(".dialog input[name=sheetnamesize]")[0].value || "60",
             back: $(".dialog select[name=sheetback]")[0].value,
@@ -374,6 +382,7 @@ var HeroSheet = mergeObject(StudioItem, {
     {
         $(".dialog input[name=sheetpos]")[0].value = sheet.id;
         $(".dialog input[name=sheetname]")[0].value = sheet.name;
+        $(".dialog input[name=sheetmainnamesize]")[0].value = sheet.nameSize || "42";
         $(".dialog input[name=sheetsubname]")[0].value = sheet.subname;
         $(".dialog input[name=sheetnamesize]")[0].value = sheet.subnameSize || "60";
         $(".dialog select[name=sheetback]")[0].value = sheet.back || "gray"; $(".dialog select[name=sheetback]").attr("data-value", sheet.back || "gray");

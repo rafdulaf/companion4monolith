@@ -77,7 +77,6 @@
 
 .sheet.herosheet div.name {
     position: absolute;
-    font-size: 42%;
     font-family: 'Primary';
     left: 2.7%;
     top: 68%;
@@ -268,13 +267,28 @@
    width: 40%;
 }
 
-.dialog .sheet .field.namesize {
-    width: 25%;
-    margin-top: 0;
-    text-align: left;
-    margin-left: 57%;
+.dialog .sheet .sizes {
+    display: flex;
 }
-.dialog .sheet .field input#hsnamesize {
+.dialog .sheet .field.namesize {
+    width: 60%;
+    margin-top: 0;
+    text-align: right;
+    
+    label {
+        text-align: right;
+    }
+}
+.dialog .sheet .field.namesize + .field.namesize {
+    width: 40%;
+    text-align: left;
+    
+    label {
+        text-align: left;
+    }    
+}
+.dialog .sheet .field input#hsnamesize,
+.dialog .sheet .field input#hsmainnamesize {
     width: 49px;
     padding-right: 15px;
     text-align: right;

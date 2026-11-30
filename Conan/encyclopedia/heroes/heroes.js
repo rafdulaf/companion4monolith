@@ -221,6 +221,7 @@ var EncyclopediaHeroes = {
         return {
             id: hero.id + "-" + Math.random(),
             name: hero.name,
+            nameSize: hero.nameSize,
             subname: hero.subname ? hero.subname : "",
             subnameSize: hero.subnameSize ? hero.subnameSize : "60",
 
