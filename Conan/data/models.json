@@ -2257,6 +2257,32 @@
             "origins": ["zamora"],
             "count": 5,
             "forum": null
+        },
+        
+        {
+            "id": "spider-god-cultits",
+            "thumb": "data/models/img/spider-god-cultists_sd.webp",
+            "images": ["data/models/img/spider-god-cultists_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["zamora"],
+            "count": 5,
+            "forum": null
+        },
+
+        {
+            "id": "black-hand-assassins",
+            "thumb": "data/models/img/black-hand-assassins_sd.webp",
+            "images": ["data/models/img/black-hand-assassins_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["zamora"],
+            "count": 5,
+            "forum": null
         }
     ]
 }

@@ -7619,6 +7619,42 @@
             "image_zoom": 104,
             "model": "brutes",
             "origins": ["zamora"]
+        },
+        
+        {
+            "id": "spider-god-cultits",
+            
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "1", 
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "yellowreroll", "2": "none", "3": "none" },
+            "skills": { "0": "defense/sacrifice", "1": "defense/untouchable", "2": "none", "3": "none" },
+            "reinforcement": "1",
+
+            "image": "data/tiles/img/spider-god-cultits.webp",
+            "image_location": {"x":51, "y":44},
+            "image_zoom": 102,
+            "model": "spider-god-cultits",
+            "origins": ["zamora"]
+        },
+
+        {
+            "id": "black-hand-assassins",
+            
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "1", 
+            "attacktype": "contact",
+            "dices": { "0": "red", "1": "yellow", "2": "none", "3": "none" },
+            "skills": { "0": "attack/precision_strike", "1": "movement/evasive", "2": "none", "3": "none" },
+            "reinforcement": "2",
+
+            "image": "data/tiles/img/black-hand-assassins.webp",
+            "image_location": {"x":50, "y":55},
+            "image_zoom": 112,
+            "model": "black-hand-assassins",
+            "origins": ["zamora"]
         }
     ]
 }
