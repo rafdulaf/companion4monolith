@@ -7629,7 +7629,7 @@
             "defense": "1", 
             "attacktype": "contact",
             "dices": { "0": "orange", "1": "yellowreroll", "2": "none", "3": "none" },
-            "skills": { "0": "defense/sacrifice", "1": "defense/untouchable", "2": "none", "3": "none" },
+            "skills": { "0": "defense/untouchable", "1": "defense/sacrifice", "2": "none", "3": "none" },
             "reinforcement": "1",
 
             "image": "data/tiles/img/spider-god-cultits.webp",

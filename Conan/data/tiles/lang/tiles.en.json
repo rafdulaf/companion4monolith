@@ -1494,7 +1494,7 @@
             }
         },
         "spawn-of-the-spider-god": {
-            "name": "Spawn of the Spider God"
+            "name": "Spawn of the Spider-God"
         },
         "perfumed-fop": {
             "name": "Perfumed Fop"
@@ -1513,7 +1513,8 @@
             }
         },
         "zamorian-guards": {
-            "name": "Zamorian Guards"
+            "name": "Zamorian Guards",
+            "size": 78
         },
         "lions": {
             "name": "Lions"
