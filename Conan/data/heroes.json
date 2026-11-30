@@ -3168,6 +3168,60 @@
             "image_location": { "x": "4", "y": "51" },
             "model": "vasha",
             "origins": ["shadowsoverluxur"]
+        },
+        
+        {
+            "id": "yara",
+            "class": [{ "type": "sorcerer" }],
+
+            "gems": 10,
+            "encumbrance": [8, 5, 7],
+
+            "melee": { "dice": "yellow", "exertion": 4 },
+            "ranged": { "dice": "yellow", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 2 },
+            "manipulation": { "dice": "red", "exertion": 4 },
+
+            "skills": [
+                { "id": "protected", "exertion": 4 },
+                { "id": "concentration", "exertion": 5 },
+                { "id": "leadership" },
+                { "id": "spell_caster" }
+            ],
+
+            "image": "data/tiles/img/yara.webp",
+            "imageHD": "data/tiles/img/yara_hd.webp",
+            "image_zoom": "127",
+            "image_location": { "x": "9", "y": "62" },
+            "model": "yara",
+            "origins": ["zamora"]
+        },
+        
+        {
+            "id": "spirit-of-yag-kosha",
+            "class": [{ "type": "sorcerer" }],
+    
+            "gems": 16,
+            "encumbrance": [10],
+    
+            "melee": { "dice": "yellow", "exertion": 2 },
+            "ranged": { "dice": "yellow", "exertion": 2 },
+            "defense": { "dice": "redreroll" },
+            "movement": { "base": 0, "exertion": 2 },
+            "manipulation": { "dice": "orange", "exertion": 2 },
+    
+            "skills": [
+                { "id": "untouchable", "exertion": 5 },
+                { "id": "spell_caster", "exertion": 5 },
+                { "id": "support", "exertion": 5 }
+            ],
+    
+            "image": "data/tiles/img/yag-kosha.webp",
+            "image_zoom": "127",
+            "image_location": { "x": "9", "y": "62" },
+            "model": "yag-kosha",
+            "origins": ["zamora"]
         }
     ]
 }
