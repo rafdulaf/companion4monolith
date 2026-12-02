@@ -3251,6 +3251,66 @@
             "image_location": { "x": "1", "y": "51" },
             "model": "high-priest",
             "origins": ["zamora"]
+        },
+        
+        {
+            "id": "razavi",
+            "class": [{ "type": "sorcerer" }],
+
+            "gems": 10,
+            "encumbrance": [8, 6, 8],
+
+            "melee": { "dice": "yellowreroll", "exertion": 4 },
+            "ranged": { "dice": "orangereroll", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 3 },
+            "manipulation": { "dice": "orange", "exertion": 4 },
+
+            "skills": [
+                { "id": "evasive", "exertion": 6 },
+                { "id": "concentration", "exertion": 6 },
+                { "id": "jinx", "exertion": 6 },
+                { "id": "untouchable"},
+                { "id": "spell_caster" }
+            ],
+
+            "image": "data/tiles/img/brutes.webp",
+            "imageHD": "data/tiles/img/brutes_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "109",
+            "image_location": { "x": "1", "y": "51" },
+            "model": "brutes",
+            "origins": ["zamora"]
+        },
+        
+        {
+            "id": "natohk",
+            "class": [{ "type": "sorcerer" }],
+
+            "gems": 10,
+            "encumbrance": [8, 6, 8],
+
+            "melee": { "dice": "yellowreroll", "exertion": 4 },
+            "ranged": { "dice": "orangereroll", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 3 },
+            "manipulation": { "dice": "orange", "exertion": 4 },
+
+            "skills": [
+                { "id": "evasive", "exertion": 6 },
+                { "id": "concentration", "exertion": 6 },
+                { "id": "jinx", "exertion": 6 },
+                { "id": "untouchable"},
+                { "id": "spell_caster" }
+            ],
+
+            "image": "data/tiles/img/natohk.webp",
+            "imageHD": "data/tiles/img/natohk_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "109",
+            "image_location": { "x": "1", "y": "51" },
+            "model": "natohk",
+            "origins": ["zamora"]
         }
     ]
 }
