@@ -65,7 +65,7 @@ var HeroSheet = mergeObject(StudioItem, {
 
         if (sheet.image)
         {
-            code += "<div class=\"image\"><img" + (!printPurpose ? LazyImage : "") + " src=\"" + sheet.image + "\" onload=\"this.style.minWidth = 0; this.style.opacity = 1;\" style=\"left: " + sheet.imagelocation.x + "%; top: " + sheet.imagelocation.y + "%; height: " + sheet.imagezoom + "%; transform: translate(0%, -50%) rotate(" + sheet.imagerotation + "deg)\"/></div>";
+            code += "<div class=\"image\"><img" + (!printPurpose ? LazyImage : "") + " src=\"" + sheet.image + "\" onload=\"this.style.minWidth = 0; this.style.opacity = 1;\" style=\"left: " + sheet.imagelocation.x + "%; top: " + sheet.imagelocation.y + "%; height: " + sheet.imagezoom + "%; transform: translate(0%, -50%) rotate(" + sheet.imagerotation + "deg)" + (sheet.imageflip ? " scaleX(-1)" : "") + "\"/></div>";
         }
 
         code += "<picture class=\"background-l3\">"
@@ -211,6 +211,10 @@ var HeroSheet = mergeObject(StudioItem, {
             + "</div>"
             + "<div class=\"hscol\">"
             + "<div class=\"sheet\">"
+                + "<div class=\"field field-floating\">"
+                    + "<input id=\"hsimageflip\" type=\"checkbox\" name=\"sheetimageflip\" onchange=\"HeroSheet._preview();\"/>"
+                    + "<label for=\"hsimageflip\">" + HeroSheet._i18n.imageflip + "</label>"
+                + "</div>"
                 + "<h1>" + HeroSheet._i18n.header1bis + "</h1>"
                 + "<div class=\"field\">"
                     + "<label for=\"hsimage\">" + HeroSheet._i18n.image + "</label>"
@@ -290,6 +294,7 @@ var HeroSheet = mergeObject(StudioItem, {
             back: "gray",
 
             image: "",
+            imageflip: false,
             imagelocation: {x: "0", y: "50"},
             imagezoom: "100",
             imagerotation: "0",
@@ -367,6 +372,7 @@ var HeroSheet = mergeObject(StudioItem, {
             subnameSize: $(".dialog input[name=sheetnamesize]")[0].value || "60",
             back: $(".dialog select[name=sheetback]")[0].value,
             image: $(".dialog input[name=sheetimage]")[0].value,
+            imageflip: $(".dialog input[name=sheetimageflip]")[0].checked,
             imagelocation: {x: $(".dialog input[name=sheetimagelocation]")[0].value || "0", y: $(".dialog input[name=sheetimagelocation2]")[0].value || "50"},
             imagezoom: $(".dialog input[name=sheetimagezoom]")[0].value || "100",
             imagerotation: $(".dialog input[name=sheetimagerotation]")[0].value || "0",
@@ -394,6 +400,7 @@ var HeroSheet = mergeObject(StudioItem, {
         $(".dialog input[name=sheetnamesize]")[0].value = sheet.subnameSize || "60";
         $(".dialog select[name=sheetback]")[0].value = sheet.back || "gray"; $(".dialog select[name=sheetback]").attr("data-value", sheet.back || "gray");
         $(".dialog input[name=sheetimage]")[0].value = sheet.image;
+        $(".dialog input[name=sheetimageflip]")[0].checked = sheet.imageflip || false;
         $(".dialog input[name=sheetimagelocation]")[0].value = sheet.imagelocation.x;
         $(".dialog input[name=sheetimagelocation2]")[0].value = sheet.imagelocation.y;
         $(".dialog input[name=sheetimagezoom]")[0].value = sheet.imagezoom;

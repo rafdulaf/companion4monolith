@@ -3255,30 +3255,29 @@
         
         {
             "id": "razavi",
-            "class": [{ "type": "sorcerer" }],
+            "class": [{ "type": "warrior" }],
 
-            "gems": 10,
-            "encumbrance": [8, 6, 8],
+            "gems": 11,
+            "encumbrance": [12, 8, 10],
 
-            "melee": { "dice": "yellowreroll", "exertion": 4 },
-            "ranged": { "dice": "orangereroll", "exertion": 3 },
+            "melee": { "dice": "red", "exertion": 5 },
+            "ranged": { "dice": "yellow", "exertion": 3 },
             "defense": { "dice": "orange" },
             "movement": { "base": 2, "exertion": 3 },
-            "manipulation": { "dice": "orange", "exertion": 4 },
+            "manipulation": { "dice": "yellowreroll", "exertion": 3 },
 
             "skills": [
-                { "id": "evasive", "exertion": 6 },
-                { "id": "concentration", "exertion": 6 },
-                { "id": "jinx", "exertion": 6 },
-                { "id": "untouchable"},
-                { "id": "spell_caster" }
+                { "id": "ambidextrous", "exertion": 6 },
+                { "id": "wall_wrecker", "exertion": 6 },
+                { "id": "bodyguard", "exertion": 7 },
+                { "id": "circular_strike", "exertion": 8 }
             ],
 
             "image": "data/tiles/img/brutes.webp",
             "imageHD": "data/tiles/img/brutes_hd.webp",
             "image_flip": "true",
-            "image_zoom": "109",
-            "image_location": { "x": "1", "y": "51" },
+            "image_zoom": "113",
+            "image_location": { "x": "4", "y": "54" },
             "model": "brutes",
             "origins": ["zamora"]
         },
@@ -3287,28 +3286,28 @@
             "id": "natohk",
             "class": [{ "type": "sorcerer" }],
 
-            "gems": 10,
-            "encumbrance": [8, 6, 8],
+            "gems": 11,
+            "encumbrance": [7, 6, 7],
 
-            "melee": { "dice": "yellowreroll", "exertion": 4 },
-            "ranged": { "dice": "orangereroll", "exertion": 3 },
+            "melee": { "dice": "orangereroll", "exertion": 4 },
+            "ranged": { "dice": "yellow", "exertion": 3 },
             "defense": { "dice": "orange" },
-            "movement": { "base": 2, "exertion": 3 },
-            "manipulation": { "dice": "orange", "exertion": 4 },
+            "movement": { "base": 2, "exertion": 4 },
+            "manipulation": { "dice": "yellowreroll", "exertion": 4 },
 
             "skills": [
-                { "id": "evasive", "exertion": 6 },
-                { "id": "concentration", "exertion": 6 },
-                { "id": "jinx", "exertion": 6 },
-                { "id": "untouchable"},
+                { "id": "leap", "exertion": 6 },
+                { "id": "ambidextrous" },
+                { "id": "support" },
+                { "id": "leadership" },
                 { "id": "spell_caster" }
             ],
 
             "image": "data/tiles/img/natohk.webp",
             "imageHD": "data/tiles/img/natohk_hd.webp",
             "image_flip": "true",
-            "image_zoom": "109",
-            "image_location": { "x": "1", "y": "51" },
+            "image_zoom": "90",
+            "image_location": { "x": "8.5", "y": "52" },
             "model": "natohk",
             "origins": ["zamora"]
         }
