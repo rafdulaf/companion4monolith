@@ -3310,6 +3310,38 @@
             "image_location": { "x": "8.5", "y": "52" },
             "model": "natohk",
             "origins": ["zamora"]
+        },
+
+        {
+            "id": "valeria-of-the-red-brotherhood",
+            "class": [{ "type": "rogue" }],
+
+            "gems": 11,
+            "encumbrance": [10, 6, 8],
+
+            "melee": { "dice": "orange", "exertion": 5 },
+            "ranged": { "dice": "yellow", "exertion": 4 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 3, "exertion": 4 },
+            "manipulation": { "dice": "orange", "exertion": 4 },
+
+            "skills": [
+                { "id": "swimming", "exertion": 5 },
+                { "id": "leap", "exertion": 5 },
+                { "id": "climb", "exertion": 5 },
+                { "id": "precision_strike", "exertion": 6 },
+                { "id": "concentration" },
+                { "id": "lock_picking" }
+            ],
+
+            "image": "data/tiles/img/valeria-of-the-red-brotherhood.webp",
+            "imageHD": "data/tiles/img/valeria-of-the-red-brotherhood_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "151",
+            "image_location": { "x": "-12", "y": "76" },
+            "model": "valeria-of-the-red-brotherhood",
+            "origins": ["tortage"]
         }
+
     ]
 }

@@ -78,13 +78,13 @@
 .sheet.herosheet div.name {
     position: absolute;
     font-family: 'Primary';
-    left: 2.7%;
+    left: 1.5%;
     top: 68%;
     color: #363131;
     transform: translate(-50%, -50%) rotate(-90deg) translate(50%, 50%);
     text-transform: uppercase;
     max-width: 39%;
-    line-height: 0.4em;
+    line-height: 1em;
 }
 .sheet.herosheet div.name span:before {
     content: " ";

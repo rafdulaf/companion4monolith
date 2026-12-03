@@ -211,6 +211,7 @@
         "belit-queen-of-the-black-coast": {
             "name": "Bêlit",
             "subname": "Queen of the Black Coast",
+            "subnameSize": 50,
             "quote": {
                 "text": "Bêlit turned toward Conan, her bosom heaving, her eyes flashing. Fierce fingers of wonder caught at his heart. She was slender, yet formed like a goddess: at once lithe and voluptuous. Her only garment was a broad silken girdle. Her white ivory limbs and the ivory globes of her breasts drove a beat of fierce passion through the Cimmerian’s pulse, even in the panting fury of battle. Her rich black hair, black as a Stygian night, fell in rippling burnished clusters down her supple back. Her dark eyes burned on the Cimmerian.\nShe was untamed as a desert wind, supple and dangerous as a she-panther.",
                 "origin": "Queen of the Black Coast"
@@ -521,6 +522,10 @@
         },
         "natohk": {
             "name": "Natohk"
+        },
+        "valeria-of-the-red-brotherhood": {
+            "name": "Valeria of the Red Brotherhood",
+            "nameSize": 32
         }
     }
 }

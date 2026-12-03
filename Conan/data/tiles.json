@@ -7655,6 +7655,27 @@
             "image_zoom": 112,
             "model": "black-hand-assassins",
             "origins": ["zamora"]
+        },
+        
+        {
+            "id": "valeria-of-the-red-brotherhood",
+
+            "colors": ["gray"],
+            "movement": "4",
+            "defense": "2", 
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "orange", "2": "none", "3": "none" },
+            "skills": { "0": "movement/evasive", "1": "attack/counterattack", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/valeria-of-the-red-brotherhood_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+
+            "image": "data/tiles/img/valeria-of-the-red-brotherhood.webp",
+            "imageHD": "data/tiles/img/valeria-of-the-red-brotherhood_hd.webp",
+            "image_location": {"x":49, "y":53},
+            "image_zoom": 121,
+            "model": "valeria-of-the-red-brotherhood",
+            "origins": ["tortage"]
         }
     ]
 }

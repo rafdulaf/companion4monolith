@@ -2283,6 +2283,18 @@
             "origins": ["zamora"],
             "count": 5,
             "forum": null
+        },
+        
+        {
+            "id": "valeria-of-the-red-brotherhood",
+            "thumb": "data/models/img/valeria-of-the-red-brotherhood_sd.webp",
+            "images": ["data/models/img/valeria-of-the-red-brotherhood_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["tortage"],
+            "forum": null
         }
     ]
 }
