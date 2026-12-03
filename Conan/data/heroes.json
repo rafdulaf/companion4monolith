@@ -3200,7 +3200,7 @@
         
         {
             "id": "spirit-of-yag-kosha",
-            "class": [{ "type": "sorcerer" }],
+            "class": [{ "type": "sorcerer", "not-recommanded": true }],
     
             "gems": 16,
             "encumbrance": [10],
