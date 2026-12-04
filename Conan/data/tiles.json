@@ -7676,6 +7676,27 @@
             "image_zoom": 121,
             "model": "valeria-of-the-red-brotherhood",
             "origins": ["tortage"]
+        },
+
+        {
+            "id": "strom",
+
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "2", 
+            "attacktype": "contact",
+            "dices": { "0": "red", "1": "red", "2": "none", "3": "none" },
+            "skills": { "0": "miscellaneous/support", "1": "defense/protected", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/strom_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+
+            "image": "data/tiles/img/strom.webp",
+            "imageHD": "data/tiles/img/strom_hd.webp",
+            "image_location": {"x":52, "y":56},
+            "image_zoom": 87,
+            "model": "strom",
+            "origins": ["tortage"]
         }
     ]
 }

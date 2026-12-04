@@ -3341,7 +3341,36 @@
             "image_location": { "x": "-12", "y": "76" },
             "model": "valeria-of-the-red-brotherhood",
             "origins": ["tortage"]
-        }
+        },
 
+        {
+            "id": "strom",
+            "class": [{ "type": "mercenary" }],
+
+            "gems": 10,
+            "encumbrance": [10, 7, 9],
+
+            "melee": { "dice": "orangereroll", "exertion": 4 },
+            "ranged": { "dice": "yellow", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 5 },
+            "manipulation": { "dice": "red", "exertion": 3 },
+
+            "skills": [
+                { "id": "ambidextrous", "exertion": 5 },
+                { "id": "feline_grace", "exertion": 6 },
+                { "id": "leap", "exertion": 6 },
+                { "id": "swimming", "exertion": 7 },
+                { "id": "untouchable", "exertion": 8 }
+            ],
+
+            "image": "data/tiles/img/strom.webp",
+            "imageHD": "data/tiles/img/strom_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "138",
+            "image_location": { "x": "1", "y": "66" },
+            "model": "strom",
+            "origins": ["tortage"]
+        }
     ]
 }
