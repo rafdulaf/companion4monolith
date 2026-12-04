@@ -2307,6 +2307,19 @@
             "size": null,
             "origins": ["tortage"],
             "forum": null
+        },
+
+        {
+            "id": "captain-ophelia",
+            "thumb": "data/models/img/captain-ophelia_sd.webp",
+            "images": ["data/models/img/captain-ophelia_1.webp"],
+            "sculptor": null,
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["tortage"],
+            "forum": null
         }
+
     ]
 }

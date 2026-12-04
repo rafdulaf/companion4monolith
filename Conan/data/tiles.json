@@ -7697,6 +7697,27 @@
             "image_zoom": 87,
             "model": "strom",
             "origins": ["tortage"]
+        },
+
+        {
+            "id": "captain-ophelia",
+
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "1", 
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "orange", "2": "none", "3": "none" },
+            "skills": { "0": "attack/reach", "1": "defense/untouchable", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/captain-ophelia_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+
+            "image": "data/tiles/img/captain-ophelia.webp",
+            "imageHD": "data/tiles/img/captain-ophelia_hd.webp",
+            "image_location": {"x":62, "y":50},
+            "image_zoom": 157,
+            "model": "captain-ophelia",
+            "origins": ["tortage"]
         }
     ]
 }
