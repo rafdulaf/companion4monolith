@@ -1550,6 +1550,23 @@
         },
         "malacar": {
             "name": "Malacar"
+        },
+        "cannibal-pirates": {
+            "name": "Pirates Cannibales",
+            "size": 80
+        },
+        "drowned-pirates": {
+            "name": "Pirates Noyés"
+        },
+        "rotting-pirates": {
+            "name": "Pirates Putréfiés"
+        },
+        "strange-villagers": {
+            "name": "Villageois Étranges",
+            "size": 73
+        },
+        "dagon-cultists": {
+            "name": "Adorateurs de Dagon"
         }
     }
 }

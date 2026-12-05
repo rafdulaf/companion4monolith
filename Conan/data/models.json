@@ -2343,6 +2343,45 @@
             "size": null,
             "origins": ["tortage"],
             "forum": null
+        },
+        
+        {
+            "id": "cannibal-pirates",
+            "thumb": "data/models/img/cannibal-pirates_sd.webp",
+            "images": ["data/models/img/cannibal-pirates_1.webp"],
+            "sculptor": null,
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["tortage"],
+            "count": 5,
+            "forum": null
+        },
+
+        {
+            "id": "drowned-pirates",
+            "thumb": "data/models/img/drowned-pirates_sd.webp",
+            "images": ["data/models/img/drowned-pirates_1.webp"],
+            "sculptor": null,
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["tortage"],
+            "count": 5,
+            "forum": null
+        },
+
+        {
+            "id": "dagon-cultists",
+            "thumb": "data/models/img/dagon-cultists_sd.webp",
+            "images": ["data/models/img/dagon-cultists_1.webp"],
+            "sculptor": null,
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["tortage"],
+            "count": 5,
+            "forum": null
         }
     ]
 }

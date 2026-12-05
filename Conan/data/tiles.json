@@ -7761,6 +7761,99 @@
             "image_zoom": 87,
             "model": "malacar",
             "origins": ["tortage"]
+        },
+
+        {
+            "id": "cannibal-pirates",
+
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "1", 
+            "attacktype": "contact",
+            "dices": { "0": "orangereroll", "1": "none", "2": "none", "3": "none" },
+            "skills": { "0": "movement/climb", "1": "movement/swimming", "2": "none", "3": "none" },
+            "reinforcement": "1",
+
+            "image": "data/tiles/img/cannibal-pirates.webp",
+            "image_flip": true,
+            "image_location": {"x":51, "y":55},
+            "image_zoom": 115,
+            "model": "cannibal-pirates",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "drowned-pirates",
+
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "2", 
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "yellow", "2": "none", "3": "none" },
+            "skills": { "0": "movement/swimming", "1": "attack/drown", "2": "none", "3": "none" },
+            "reinforcement": "2",
+
+            "image": "data/tiles/img/drowned-pirates.webp",
+            "image_flip": true,
+            "image_location": {"x":49, "y":53},
+            "image_zoom": 107,
+            "model": "drowned-pirates",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "rotting-pirates",
+
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "1", 
+            "attacktype": "contact",
+            "dices": { "0": "yellow", "1": "yellow", "2": "none", "3": "none" },
+            "skills": { "0": "attack/attack_from_beyond", "1": "miscellaneous/horror", "2": "none", "3": "none" },
+            "reinforcement": "2",
+
+            "image": "data/tiles/img/drowned-pirates.webp",
+            "image_flip": true,
+            "image_location": {"x":49, "y":53},
+            "image_zoom": 107,
+            "model": "drowned-pirates",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "strange-villagers",
+
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "1", 
+            "attacktype": "contact",
+            "dices": { "0": "yellow", "1": "yellow", "2": "none", "3": "none" },
+            "skills": { "0": "movement/swimming", "1": "none", "2": "none", "3": "none" },
+            "reinforcement": "1",
+
+            "image": "data/tiles/img/dagon-cultists.webp",
+            "image_location": {"x":55, "y":51},
+            "image_zoom": 103,
+            "model": "dagon-cultists",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "dagon-cultists",
+
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "1", 
+            "attacktype": "ranged",
+            "dices": { "0": "yellow", "1": "yellow", "2": "none", "3": "none" },
+            "skills": { "0": "attack/elite_shooter", "1": "movement/swimming", "2": "magic/spell_caster", "3": "none" },
+            "reinforcement": "1",
+
+            "image": "data/tiles/img/dagon-cultists.webp",
+            "image_location": {"x":55, "y":51},
+            "image_zoom": 103,
+            "model": "dagon-cultists",
+            "origins": ["tortage"]
         }
     ]
 }
