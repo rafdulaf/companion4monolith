@@ -7790,7 +7790,7 @@
             "defense": "2", 
             "attacktype": "contact",
             "dices": { "0": "orange", "1": "yellow", "2": "none", "3": "none" },
-            "skills": { "0": "movement/swimming", "1": "attack/drown", "2": "none", "3": "none" },
+            "skills": { "0": "attack/drown", "1": "movement/swimming", "2": "none", "3": "none" },
             "reinforcement": "2",
 
             "image": "data/tiles/img/drowned-pirates.webp",
