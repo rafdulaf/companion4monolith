@@ -2331,6 +2331,18 @@
             "size": null,
             "origins": ["tortage"],
             "forum": null
+        },
+
+        {
+            "id": "malacar",
+            "thumb": "data/models/img/malacar_sd.webp",
+            "images": ["data/models/img/malacar_1.webp"],
+            "sculptor": null,
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["tortage"],
+            "forum": null
         }
     ]
 }

@@ -3431,6 +3431,34 @@
             "image_location": { "x": "-10", "y": "64" },
             "model": "red-silas",
             "origins": ["tortage"]
+        },
+
+        {
+            "id": "malacar",
+            "class": [{ "type": "sorcerer" }],
+
+            "gems": 10,
+            "encumbrance": [8, 6, 8],
+
+            "melee": { "dice": "yellowreroll", "exertion": 4 },
+            "ranged": { "dice": "yellowreroll", "exertion": 3 },
+            "defense": { "dice": "orange" },
+            "movement": { "base": 2, "exertion": 2 },
+            "manipulation": { "dice": "orange", "exertion": 3 },
+
+            "skills": [
+                { "id": "swimming", "exertion": 6 },
+                { "id": "spell_caster", "exertion": 7 },
+                { "id": "attack_from_beyond" },
+                { "id": "leadership" }
+            ],
+
+            "image": "data/tiles/img/malacar.webp",
+            "imageHD": "data/tiles/img/malacar_hd.webp",
+            "image_zoom": "136",
+            "image_location": { "x": "1", "y": "67" },
+            "model": "malacar",
+            "origins": ["tortage"]
         }
     ]
 }
