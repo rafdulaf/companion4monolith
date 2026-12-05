@@ -7718,6 +7718,27 @@
             "image_zoom": 157,
             "model": "captain-ophelia",
             "origins": ["tortage"]
+        },
+
+        {
+            "id": "red-silas",
+
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "3", 
+            "attacktype": "ranged",
+            "dices": { "0": "redreroll", "1": "orangereroll", "2": "none", "3": "none" },
+            "skills": { "0": "miscellaneous/concentration", "1": "attack/precision_shot", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/red-silas_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+
+            "image": "data/tiles/img/red-silas.webp",
+            "imageHD": "data/tiles/img/red-silas_hd.webp",
+            "image_location": {"x":52, "y":53},
+            "image_zoom": 122,
+            "model": "red-silas",
+            "origins": ["tortage"]
         }
     ]
 }

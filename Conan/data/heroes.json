@@ -3401,6 +3401,36 @@
             "image_location": { "x": "-14", "y": "63" },
             "model": "captain-ophelia",
             "origins": ["tortage"]
+        },
+
+        {
+            "id": "red-silas",
+            "class": [{ "type": "warrior" }],
+
+            "gems": 10,
+            "encumbrance": [10, 8, 10],
+
+            "melee": { "dice": "red", "exertion": 4 },
+            "ranged": { "dice": "red", "exertion": 2 },
+            "defense": { "dice": "yellowreroll" },
+            "movement": { "base": 2, "exertion": 3 },
+            "manipulation": { "dice": "yellow", "exertion": 4 },
+
+            "skills": [
+                { "id": "swimming", "exertion": 6 },
+                { "id": "climb", "exertion": 6 },
+                { "id": "leap", "exertion": 7 },
+                { "id": "leadership" },
+                { "id": "circular_strike" }
+            ],
+
+            "image": "data/tiles/img/red-silas.webp",
+            "imageHD": "data/tiles/img/red-silas_hd.webp",
+            "image_flip": "true",
+            "image_zoom": "142",
+            "image_location": { "x": "-10", "y": "64" },
+            "model": "red-silas",
+            "origins": ["tortage"]
         }
     ]
 }

@@ -2319,7 +2319,18 @@
             "size": null,
             "origins": ["tortage"],
             "forum": null
-        }
+        },
 
+        {
+            "id": "red-silas",
+            "thumb": "data/models/img/red-silas_sd.webp",
+            "images": ["data/models/img/red-silas_1.webp"],
+            "sculptor": null,
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["tortage"],
+            "forum": null
+        }
     ]
 }
