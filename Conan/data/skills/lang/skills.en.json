@@ -61,6 +61,10 @@
             "title": "Precision Shot",
             "text": "When you perform a Ranged Attack, your target’s defense power is decreased by 1."
         },
+        "drown": {
+            "title": "Drown",
+            "text": "When you attack a Hero in a water area and deal any damage, the Hero places a Drowning token {token_drowning} either on the Melee space or the Move space of their Hero sheet. Each {token_drowning} token reduces by 1 the exertion limit of that action. When either exertion limit is reduced to zero, that Hero immediately dies. If the Hero chooses a Cautious stance in a non-water area, remove all {token_drowning} tokens from their Hero sheet."
+        },
         "blocking": {
             "title": "Blocking",
             "text": "Enemy units cannot move out of your area, except those with the Evasive, Flying, or Intangible skill.",
