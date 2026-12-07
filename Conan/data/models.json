@@ -2382,6 +2382,18 @@
             "origins": ["tortage"],
             "count": 5,
             "forum": null
+        },
+        
+        {
+            "id": "king-conan-on-his-throne",
+            "thumb": "data/models/img/king-conan-on-his-throne_sd.webp",
+            "images": ["data/models/img/king-conan-on-his-throne_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["king-conan-on-his-throne"],
+            "forum": null
         }
     ]
 }
