@@ -7854,6 +7854,99 @@
             "image_zoom": 103,
             "model": "dagon-cultists",
             "origins": ["tortage"]
+        },
+        
+        {
+            "id": "abhorrent-tentacles",
+            
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "1", 
+            "attacktype": "contact",
+            "dices": { "0": "yellowreroll", "1": "yellow", "2": "none", "3": "none" },
+            "skills": { "0": "movement/climb", "1": "none", "2": "none", "3": "none" },
+            "reinforcement": "1",
+
+            "image": "data/tiles/img/tentacles.webp",
+            "imageHD": "data/tiles/img/tentacles_hd.webp",
+            "image_location": {"x":67, "y":59},
+            "image_zoom": 50,
+            "model": "tentacles",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "tentacles-from-the-deep",
+            
+            "colors": ["blue", "red"],
+            "movement": "3",
+            "defense": "0", 
+            "attacktype": "contact",
+            "dices": { "0": "yellowreroll", "1": "none", "2": "none", "3": "none" },
+            "skills": { "0": "movement/intangible", "1": "attack/drown", "2": "none", "3": "none" },
+            "reinforcement": "1",
+
+            "image": "data/tiles/img/tentacles.webp",
+            "imageHD": "data/tiles/img/tentacles_hd.webp",
+            "image_location": {"x":67, "y":59},
+            "image_zoom": 50,
+            "model": "tentacles",
+            "origins": ["tortage"]
+        },
+        
+        {
+            "id": "pirate-skeletons",
+            
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "1",
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "none", "2": "none", "3": "none" },
+            "skills": { "0": "defense/untouchable", "1": "none", "2": "none", "3": "none" },
+            "reinforcement": "1",
+    
+            "image": "data/tiles/img/skeletons.webp",
+            "imageHD": "data/tiles/img/skeletons_hd.webp",
+            "image_location": {"x":64, "y":50},
+            "image_zoom": 123,
+            "model": "skeletons",
+            "origins": ["tortage"]
+        },
+        
+        {
+            "id": "lurker-in-the-deep",
+            
+            "colors": ["gray"],
+            "movement": "1",
+            "defense": "4",
+            "attacktype": "contact",
+            "dices": { "0": "redreroll", "1": "red", "2": "red", "3": "none" },
+            "skills": { "0": "attack/drown", "1": "miscellaneous/horror", "2": "none", "3": "none" },
+    
+            "image": "data/tiles/img/thaug.webp",
+            "imageHD": "data/tiles/img/thaug_hd.webp",
+            "image_location": {"x":37, "y":50},
+            "image_zoom": 276,
+            "model": "thaug",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "horror-from-the-sea",
+            
+            "colors": ["gray"],
+            "movement": "1",
+            "defense": "6",
+            "attacktype": "contact",
+            "dices": { "0": "redreroll", "1": "redreroll", "2": "none", "3": "none" },
+            "skills": { "0": "miscellaneous/jinx", "1": "miscellaneous/fascination", "2": "none", "3": "none" },
+
+            "image": "data/tiles/img/thaug.webp",
+            "imageHD": "data/tiles/img/thaug_hd.webp",
+            "image_location": {"x":37, "y":50},
+            "image_zoom": 276,
+            "model": "thaug",
+            "origins": ["tortage"]
         }
     ]
 }
