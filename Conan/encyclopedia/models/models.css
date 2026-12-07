@@ -58,6 +58,9 @@
     background-color: rgba(0,0,0,0.3);
     text-align: center;
 }
+#encyclopedia-models-wrapper a > div > span.many-names {
+    font-size: 13px;
+}
 /*#encyclopedia-models-wrapper a > div > span > span {
     font-size: 60%;
 }*/
