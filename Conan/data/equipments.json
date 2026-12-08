@@ -3057,6 +3057,59 @@
             "imagelocation": {"x": "46", "y": "37"},
             "imagezoom": "101",
             "origins": ["tortage"]
+        },
+        
+        {
+            "id": "boarding-pike",
+            "encumbrance": "2",
+            "skills": {"0": "attack/reach", "1": "none"},
+            "skillsatbottom": true,
+            
+            "melee": { "0": "orangereroll", "1": "none" },
+            "ranged": { "0": "none", "1": "none", "throwable": false },
+            "manipulation": { "0": "none", "1": "none", "explosive": false },
+            "active": { "0": "none", "1": "none" },
+            "passive": { "0": "none", "1": "none" },
+
+            "image": "data/equipments/img/boarding-pike.webp",
+            "imagelocation": {"x": "49", "y": "47"},
+            "imagezoom": "92",
+            "imagerotation": 6,
+            "origins": ["tortage"]
+        },
+        
+        {
+            "id": "runic-axe",
+            "encumbrance": "0",
+            
+            "melee": { "0": "none", "1": "none" },
+            "ranged": { "0": "red", "1": "none", "throwable": true },
+            "manipulation": { "0": "none", "1": "none", "explosive": false },
+            "active": { "0": "none", "1": "none" },
+            "passive": { "0": "none", "1": "none" },
+            
+            
+            "image": "data/equipments/img/runic-axe.webp",
+            "imagelocation": {"x": "51", "y": "42"},
+            "imagezoom": "109",
+            "origins": ["tortage"]
+        },
+
+        {
+            "id": "runic-axe",
+            "encumbrance": "0",
+            
+            "melee": { "0": "none", "1": "none" },
+            "ranged": { "0": "red", "1": "none", "throwable": true },
+            "manipulation": { "0": "none", "1": "none", "explosive": false },
+            "active": { "0": "none", "1": "none" },
+            "passive": { "0": "none", "1": "none" },
+            
+            
+            "image": "data/equipments/img/runic-axe_2.webp",
+            "imagelocation": {"x": "51", "y": "42"},
+            "imagezoom": "109",
+            "origins": ["tortage"]
         }
     ]
 }
