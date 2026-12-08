@@ -139,6 +139,16 @@
 .card.equipement .skills-separator ~ .skills img.background-skills { top: 0; }
 .card.equipement .skills-separator ~ .skills + .skills img.background-skills { top: unset; bottom: 5%; }
 
+.card.equipement .skills.skills-at-top {
+    position: absolute;
+    left: 6%;
+    top: 14%;
+    width: 88%;
+    height: 26.4%;
+}
+.card.equipement .skills.skills-at-top.lower { top: 32%; }
+.card.equipement .skills.skills-at-top img.background-skills { top: 0; bottom: auto; }
+
 .card.equipement .skillsbonus .bonus {
     height: 50%;
     position: absolute;

@@ -29,6 +29,7 @@ CardEquipment._i18n = {
     'skillsPosition2': "Al di sotto del separatore",
     'skillsPosition3': "Con la prima azione",
     'skillsPosition4': "Con la seconda azione",
+    'skillsPosition5': "In alto",
     'meleeAttack': "Attacco in mischia",
     'manipulation': "Manipolazione",
     'manipulationExplosive': "Esplosiva",

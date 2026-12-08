@@ -230,7 +230,21 @@ var CardEquipment = mergeObject(StudioItem, {
             lastIsLarge = card.manipulation[0] != 'none';
         }
 
-                if (card.skills && (card.skillsatbottom === false || card.skillsatbottom === "false" || card.skillsatbottom === "false2") && card.skills[0] != 'none')
+        if (card.skills && card.skillsatbottom === "false3" && card.skills[0] != 'none')
+        {
+            var hasSecondSkill = card.skills[1] && card.skills[1] != 'none';
+            code += "<div class=\"skills skills-at-top" + (hasSecondSkill ? " lower" : "") + "\">"
+                     + "<img class=\"background-skills\" src=\"" + CardEquipment._getSkillImage(card.skills[0]) + "?version=" + Version + "\"/>"
+                   + "</div>";
+
+            if (hasSecondSkill)
+            {
+                code += "<div class=\"skills skills-at-top\">"
+                         + "<img class=\"background-skills\" src=\"" + CardEquipment._getSkillImage(card.skills[1]) + "?version=" + Version + "\"/>"
+                       + "</div>";
+            }
+        }
+        else if (card.skills && (card.skillsatbottom === false || card.skillsatbottom === "false" || card.skillsatbottom === "false2") && card.skills[0] != 'none')
         {
             if (level != 0 && (card.skillsatbottom === false || card.skillsatbottom === "false"))
             {
@@ -382,7 +396,7 @@ var CardEquipment = mergeObject(StudioItem, {
                     + "<select id=\"eqskills\" class=\"skills\" name=\"cardskills1\" onchange=\"CardEquipment._preview();\"><option value=\"none\">" + CardEquipment._i18n.skillsNone + "</option>" + _skills() + "</select>"
                     + "<select id=\"eqskills2\" class=\"skills\" name=\"cardskills2\" onchange=\"CardEquipment._preview();\"><option value=\"none\">" + CardEquipment._i18n.skillsNone + "</option>" + _skills() + "</select>"
                     + "<label for=\"eqskillsposition\">" + CardEquipment._i18n.skillsPosition + "</label>"
-                    + "<select id=\"eqskillsposition\" name=\"cardskillsposition\" onchange=\"CardEquipment._preview();\"><option value=\"false\">" + CardEquipment._i18n.skillsPosition1 + "</option><option value=\"false2\">" + CardEquipment._i18n.skillsPosition2 + "</option><option value=\"true\">" + CardEquipment._i18n.skillsPosition3 + "</option><option value=\"true2\">" + CardEquipment._i18n.skillsPosition4 + "</option></select>"
+                    + "<select id=\"eqskillsposition\" name=\"cardskillsposition\" onchange=\"CardEquipment._preview();\"><option value=\"false\">" + CardEquipment._i18n.skillsPosition1 + "</option><option value=\"false2\">" + CardEquipment._i18n.skillsPosition2 + "</option><option value=\"true\">" + CardEquipment._i18n.skillsPosition3 + "</option><option value=\"true2\">" + CardEquipment._i18n.skillsPosition4 + "</option><option value=\"false3\">" + CardEquipment._i18n.skillsPosition5 + "</option></select>"
                 + "</div>"
                 + "<div class=\"field weight\">"
                     + "<label for=\"eqweight\">" + CardEquipment._i18n.weight + "</label>"
