@@ -876,6 +876,14 @@
                 "textSize": 133,
                 "textInter": 76
             }
+        },
+        "dagons-embrace": {
+            "title": "Étreinte de Dagon",
+            "text": "Ciblez une zone hors de l’eau en ligne de vue. Tous les Héros dans la zone doivent placer un pion Noyade {token_drowning} sur leur fiche de Héros. Pla&shy;cez un pion Eau {token_water} dans la zone, elle de&shy;vient une zone d’eau.",
+            "textStyle": {
+                "textSize": 136,
+                "textInter": 73
+            }
         }
     }
 }

@@ -2792,6 +2792,30 @@
 
             "image": "data/spells/img/power_of_yag.webp",
             "origins": ["zamora"]
+        },
+        
+        {
+            "id": "dagons-embrace",
+            
+            "cost": "2",
+            "saturation": "6",
+            "explosion": false,
+            "reaction": false,
+
+            "forOverlord": true,
+            "forHeroes": false,
+
+            "forSkill": false,
+            "forAttack": true,
+            "forDefense": false,
+            "forFight": false,
+            "forManipulation": false,
+            "forMove": false,
+            "forRange": false,
+            "forEnergy": false,
+
+            "image": "data/spells/img/dagons-embrace.webp",
+            "origins": ["tortage"]
         }
     ]
 }

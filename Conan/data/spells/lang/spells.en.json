@@ -875,6 +875,14 @@
                 "textSize": 143,
                 "textInter": 70
             }
+        },
+        "dagons-embrace": {
+            "title": "Dagon's Embrace",
+            "text": "Target a non-water area in your line of sight. Each Hero in that area must place a Drowning token {token_drowning} on their Hero sheet. Place a Water token {token_water} in the area, it is now a water area.",
+            "textStyle": {
+                "textSize": 140,
+                "textInter": 71
+            }
         }
     }
 }
