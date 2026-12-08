@@ -520,6 +520,14 @@
                 "textSize": 89,
                 "textInter": 72
             }
+        },
+        "grappling-hook": {
+            "title": "TODO TRANSLATE Grappling Hook",
+            "text": "TODO TRANSLATE Can only be used against targets in your area or adjacent areas with line of sight.",
+            "textStyle": {
+                "textSize": 84,
+                "textInter": 70
+            }
         }        
     }
 }

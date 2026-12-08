@@ -3003,6 +3003,25 @@
             "imagelocation": {"x": "50", "y": "34"},
             "imagezoom": "95",
             "origins": ["zamora"]
+        },
+        
+        {
+            "id": "grappling-hook",
+            "encumbrance": "1",
+            "skills": {"0": "movement/climb", "1": "none"},
+            "skillsatbottom": "false3",
+            
+            "melee": { "0": "none", "1": "none" },
+            "ranged": { "0": "yellowreroll", "1": "none", "throwable": false },
+            "manipulation": { "0": "none", "1": "none", "explosive": false },
+            "active": { "0": "none", "1": "none" },
+            "passive": { "0": "none", "1": "none" },
+            
+            "image": "data/equipments/img/grappling-hook.webp",
+            "imagelocation": {"x": "50", "y": "40"},
+            "imagezoom": "82",
+            "imagerotation": 271,
+            "origins": ["tortage"]
         }
     ]
 }
