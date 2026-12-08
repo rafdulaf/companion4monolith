@@ -3022,6 +3022,41 @@
             "imagezoom": "82",
             "imagerotation": 271,
             "origins": ["tortage"]
+        },
+        
+        {
+            "id": "cutlass",
+            "encumbrance": "1",
+
+            "melee": { "0": "orangereroll", "1": "none" },
+            "ranged": { "0": "none", "1": "none", "throwable": false },
+            "manipulation": { "0": "none", "1": "none", "explosive": false },
+            "active": { "0": "yellow", "1": "none" },
+            "passive": { "0": "none", "1": "none" },
+
+            "image": "data/equipments/img/cutlass2.webp",
+            "imagelocation": {"x": "55", "y": "50"},
+            "imagezoom": "112",
+            "origins": ["tortage"]
+        }
+        ,
+
+        {
+            "id": "hook",
+            "encumbrance": "0",
+            "skills": {"0": "attack/precision_strike", "1": "none"},
+            "textStartLeft": true,
+
+            "melee": { "0": "none", "1": "none" },
+            "ranged": { "0": "none", "1": "none", "throwable": false },
+            "manipulation": { "0": "none", "1": "none", "explosive": false },
+            "active": { "0": "none", "1": "none" },
+            "passive": { "0": "none", "1": "none" },
+
+            "image": "data/equipments/img/hook.webp",
+            "imagelocation": {"x": "46", "y": "37"},
+            "imagezoom": "101",
+            "origins": ["tortage"]
         }
     ]
 }

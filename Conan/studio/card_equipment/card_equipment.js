@@ -271,7 +271,7 @@ var CardEquipment = mergeObject(StudioItem, {
         {
             if (card.manipulation.force == "text")
             {
-                code += "<div class='text manip-text" + " level" + (manipLevel) + "' style='font-size: " + card.textSize + "%; line-height: " + card.textInter + "%;'><div>" + toText(About._replace(card.text)) + "</div></div>";
+                code += "<div class='text manip-text" + " level" + (manipLevel) + "' style='font-size: " + card.textSize + "%; line-height: " + card.textInter + "%;'><div>" + About._replace(toText(card.text)) + "</div></div>";
             }
             else
             {
@@ -282,7 +282,7 @@ var CardEquipment = mergeObject(StudioItem, {
                 
                 if (textMalus > 0) textMalus--;
                 
-                code += "<div class='text lastIsLarge-" + lastIsLarge + " level" + (level - textMalus) + (card.textStartLeft ? " startAtLeft" : (card.textSeparator === false ? " noTextSeparator" : "")) + "' style='font-size: " + card.textSize + "%; line-height: " + card.textInter + "%;'><div>" + toText(About._replace(card.text)) + "</div></div>";
+                code += "<div class='text lastIsLarge-" + lastIsLarge + " level" + (level - textMalus) + (card.textStartLeft ? " startAtLeft" : (card.textSeparator === false ? " noTextSeparator" : "")) + "' style='font-size: " + card.textSize + "%; line-height: " + card.textInter + "%;'><div>" + About._replace(toText(card.text)) + "</div></div>";
             }
             
             function toText(text) {
