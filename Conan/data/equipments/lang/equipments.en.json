@@ -539,6 +539,56 @@
         },
         "runic-axe": {
             "title": "Runic Axe"
+        },
+        "cimmerian-boots": {
+            "title": "Cimmerian Boots"
+        },
+        "coin-bag": {
+            "title": "Coin Bag",
+            "text": "\nDiscard and place this card on an Overlord’s tile. That tile’s next activation is wasted."
+        },
+        "eye-patch": {
+            "title": "Eye Patch"
+        },
+        "falcon": {
+            "title": "Falcon"
+        },
+        "fresh-meat": {
+            "title": "Fresh Meat"
+        },
+        "hand-of-acheron": {
+            "title": "Hand of Acheron",
+            "text": "Place {gem_red}{gem_red} on this card. A Hero with Spell Caster may use these gems to cast spells. During the Start phase, move both gems back to the card."
+        },
+        "hooded-cloak": {
+            "title": "Hooded Cloak",
+            "text": "\n\nDiscard to gain Evasive until the end of the Heroes’ turn.",
+            "textStyle": {
+                "textSize": 93,
+                "textInter": 70
+            }
+        },
+        "hyrkanian-bow": {
+            "title": "Hyrkanian Bow"
+        },
+        "ritual-knife": {
+            "title": "Ritual Knife",
+            "text": "Discard after using this weapon during an Attack to recover gems equal to the damage caused.",
+            "textStyle": {
+                "textSize": 86,
+                "textInter": 63
+            }
+        },
+        "serpent": {
+            "title": "Serpent",
+            "text": "Discard to attack a unit in your area; roll {dice_red_reroll}. The unit suffers unavoidable damage."
+        },
+        "war-horn": {
+            "title": "War Horn"
+        },
+        "assassins-cloak": {
+            "title": "Assassin's Cloak",
+            "text": "Discard to add {dice_red_reroll}{dice_red_reroll} to your next Attack."
         }
     }
 }

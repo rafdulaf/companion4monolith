@@ -538,6 +538,68 @@
         },
         "runic-axe": {
             "title": "TODO TRANSLATE Runic Axe"
+        },
+        "cimmerian-boots": {
+            "title": "TODO TRANSLATE Cimmerian Boots"
+        },
+        "coin-bag": {
+            "title": "TODO TRANSLATE Coin Bag",
+            "text": "TODO TRANSLATE \nDiscard and place this card on an Overlord’s tile. That tile’s next activation is wasted.",
+            "textStyle": {
+                "textSize": 95,
+                "textInter": 70
+            }
+        },
+        "eye-patch": {
+            "title": "TODO TRANSLATE Eye Patch"
+        },
+        "falcon": {
+            "title": "TODO TRANSLATE Falcon"
+        },
+        "fresh-meat": {
+            "title": "TODO TRANSLATE Fresh Meat"
+        },
+        "hand-of-acheron": {
+            "title": "TODO TRANSLATE Hand of Acheron",
+            "text": "TODO TRANSLATE Place {gem_red}{gem_red} on this card. A Hero with Spell Caster may use these gems to cast spells. During the Start phase, move both gems back to the card."
+        },
+        "hooded-cloak": {
+            "title": "TODO TRANSLATE Hooded Cloak",
+            "text": "TODO TRANSLATE \n\nDiscard to gain Evasive until the end of the Heroes’ turn.",
+            "textStyle": {
+                "textSize": 92,
+                "textInter": 80
+            }
+        },
+        "hyrkanian-bow": {
+            "title": "TODO TRANSLATE Hyrkanian Bow"
+        },
+        "ritual-knife": {
+            "title": "TODO TRANSLATE Ritual Knife",
+            "text": "TODO TRANSLATE Discard after using this weapon during an Attack to recover gems equal to the damage caused.",
+            "textStyle": {
+                "textSize": 81,
+                "textInter": 63
+            }
+        },
+        "serpent": {
+            "title": "TODO TRANSLATE Serpent",
+            "text": "TODO TRANSLATE Discard to attack a unit in your area; roll {dice_red_reroll}. The unit suffers unavoidable damage.",
+            "textStyle": {
+                "textSize": 103,
+                "textInter": 73
+            }
+        },
+        "war-horn": {
+            "title": "TODO TRANSLATE War Horn"
+        },
+        "assassins-cloak": {
+            "title": "TODO TRANSLATE Assassin's Cloak",
+            "text": "TODO TRANSLATE Discard to add {dice_red_reroll}{dice_red_reroll} to your next Attack.",
+            "textStyle": {
+                "textSize": 86,
+                "textInter": 70
+            }
         }
     }
 }
