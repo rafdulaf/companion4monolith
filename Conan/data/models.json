@@ -2394,6 +2394,150 @@
             "size": null,
             "origins": ["king-conan-on-his-throne"],
             "forum": null
+        },
+        
+        {
+            "id": "aengus",
+            "thumb": "data/models/img/aengus_sd.webp",
+            "images": ["data/models/img/aengus_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["origins"],
+            "forum": null
+        },
+        
+        {
+            "id": "alcina",
+            "thumb": "data/models/img/alcina_sd.webp",
+            "images": ["data/models/img/alcina_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["origins"],
+            "forum": null
+        },
+        
+        {
+            "id": "aleister",
+            "thumb": "data/models/img/aleister_sd.webp",
+            "images": ["data/models/img/aleister_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["origins"],
+            "forum": null
+        },
+        
+        {
+            "id": "chaghatai",
+            "thumb": "data/models/img/chaghatai_sd.webp",
+            "images": ["data/models/img/chaghatai_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["origins"],
+            "forum": null
+        },
+        
+        {
+            "id": "davor",
+            "thumb": "data/models/img/davor_sd.webp",
+            "images": ["data/models/img/davor_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["origins"],
+            "forum": null
+        },
+        
+        {
+            "id": "elira",
+            "thumb": "data/models/img/elira_sd.webp",
+            "images": ["data/models/img/elira_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["origins"],
+            "forum": null
+        },
+        
+        {
+            "id": "gudrun",
+            "thumb": "data/models/img/gudrun_sd.webp",
+            "images": ["data/models/img/gudrun_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["origins"],
+            "forum": null
+        },
+        
+        {
+            "id": "hanzi",
+            "thumb": "data/models/img/hanzi_sd.webp",
+            "images": ["data/models/img/hanzi_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["origins"],
+            "forum": null
+        },
+        
+        {
+            "id": "kane",
+            "thumb": "data/models/img/kane_sd.webp",
+            "images": ["data/models/img/kane_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["origins"],
+            "forum": null
+        },
+        
+        {
+            "id": "mhambi",
+            "thumb": "data/models/img/mhambi_sd.webp",
+            "images": ["data/models/img/mhambi_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["origins"],
+            "forum": null
+        },
+    
+        {
+            "id": "nafiza",
+            "thumb": "data/models/img/nafiza_sd.webp",
+            "images": ["data/models/img/nafiza_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["origins"],
+            "forum": null
+        },
+
+        {
+            "id": "xyphon",
+            "thumb": "data/models/img/xyphon_sd.webp",
+            "images": ["data/models/img/xyphon_1.webp"],
+            "sculptor": { "name": "Gael Goumon", "link": "https://www.facebook.com/gael.goumon" },
+            "paint": null,
+            "type": "human",
+            "size": null,
+            "origins": ["origins"],
+            "forum": null
         }
     ]
 }
