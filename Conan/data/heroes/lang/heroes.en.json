@@ -540,40 +540,76 @@
             "name": "Malacar"
         },
         "aengus": {
-            "name": "Aengus"
+            "name": "Aengus",
+            "nameSize": 37,
+            "subname": ", From the Hills",
+            "subnameSize": 48
         },
         "alcina": {
-            "name": "Alcina"
+            "name": "Alcina",
+            "nameSize": 37,
+            "subname": ", From Parts Unknown",
+            "subnameSize": 48
         },
         "aleister": {
-            "name": "Aleister"
+            "name": "Aleister",
+            "nameSize": 37,
+            "subname": ", From Civilized Lands",
+            "subnameSize": 48
         },
         "chaghatai": {
-            "name": "Chaghatai"
+            "name": "Chaghatai",
+            "nameSize": 37,
+            "subname": ", From the Steppes",
+            "subnameSize": 48
         },
         "davor": {
-            "name": "Davor"
+            "name": "Davor",
+            "nameSize": 37,
+            "subname": ", From the blood of Jhebbal Sag",
+            "subnameSize": 44
         },
         "elira": {
-            "name": "Elira"
+            "name": "Elira",
+            "nameSize": 37,
+            "subname": ", From the Blood of a Demon",
+            "subnameSize": 48
         },
         "gudrun": {
-            "name": "Gudrun"
+            "name": "Gudrun",
+            "nameSize": 37,
+            "subname": ", From the North",
+            "subnameSize": 48
         },
         "hanzi": {
-            "name": "Hanzi"
+            "name": "Hanzi",
+            "nameSize": 37,
+            "subname": ", From the Streets",
+            "subnameSize": 48
         },
         "kane": {
-            "name": "Kane"
+            "name": "Kane",
+            "nameSize": 37,
+            "subname": ", From the Blood-stained tide",
+            "subnameSize": 48
         },
         "mhambi": {
-            "name": "Mhambi"
+            "name": "Mhambi",
+            "nameSize": 37,
+            "subname": ", From the Wilds",
+            "subnameSize": 48
         },
         "nafiza": {
-            "name": "Nafiza"
+            "name": "Nafiza",
+            "nameSize": 37,
+            "subname": ", From the Shadows",
+            "subnameSize": 48
         },
         "xyphon": {
-            "name": "Xyphon"
+            "name": "Xyphon",
+            "nameSize": 37,
+            "subname": ", From the Blood of Acheron",
+            "subnameSize": 48
         }
     }
 }

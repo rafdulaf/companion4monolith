@@ -545,40 +545,76 @@
             "name": "Malacar"
         },
         "aengus": {
-            "name": "Aengus"
+            "name": "Aengus",
+            "nameSize": 37,
+            "subname": ", du peuple des collines",
+            "subnameSize": 48
         },
         "alcina": {
-            "name": "Alcina"
+            "name": "Alcina",
+            "nameSize": 37,
+            "subname": ", venue d’ailleurs",
+            "subnameSize": 48
         },
         "aleister": {
-            "name": "Aleister"
+            "name": "Aleister",
+            "nameSize": 37,
+            "subname": ", des contrées civilisées",
+            "subnameSize": 48
         },
         "chaghatai": {
-            "name": "Chaghatai"
+            "name": "Djaghataï",
+            "nameSize": 37,
+            "subname": ", du peuple des steppes",
+            "subnameSize": 44
         },
         "davor": {
-            "name": "Davor"
+            "name": "Davor",
+            "nameSize": 37,
+            "subname": ", de la lignée de Jhebbal Sag",
+            "subnameSize": 48
         },
         "elira": {
-            "name": "Elira"
+            "name": "Elira",
+            "nameSize": 37,
+            "subname": ", engeance démoniaque",
+            "subnameSize": 48
         },
         "gudrun": {
-            "name": "Gudrun"
+            "name": "Gudrun",
+            "nameSize": 37,
+            "subname": ", fille du Nord",
+            "subnameSize": 48
         },
         "hanzi": {
-            "name": "Hanzi"
+            "name": "Hanzi",
+            "nameSize": 37,
+            "subname": ", enfant des rues",
+            "subnameSize": 48
         },
         "kane": {
-            "name": "Kane"
+            "name": "Kane",
+            "nameSize": 37,
+            "subname": ", surgi de l’Écume écarlate",
+            "subnameSize": 48
         },
         "mhambi": {
-            "name": "Mhambi"
+            "name": "Mhambi",
+            "nameSize": 37,
+            "subname": ", des contrées sauvages",
+            "subnameSize": 48
         },
         "nafiza": {
-            "name": "Nafiza"
+            "name": "Nafiza",
+            "nameSize": 37,
+            "subname": ", émissaire des Ombres",
+            "subnameSize": 48
         },
         "xyphon": {
-            "name": "Xyphon"
+            "name": "Xyphon",
+            "nameSize": 37,
+            "subname": ", de la lignée Achéronienne",
+            "subnameSize": 48
         }
     }
 }
