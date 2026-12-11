@@ -7947,6 +7947,252 @@
             "image_zoom": 276,
             "model": "thaug",
             "origins": ["tortage"]
+        },
+        
+        {
+            "id": "aengus",
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "redreroll", "1": "redreroll", "2": "none", "3": "none" },
+            "skills": { "0": "attack/constriction", "1": "movement/climb", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/aengus_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+    
+            "image": "data/tiles/img/aengus.webp",
+            "imageHD": "data/tiles/img/aengus_hd.webp",
+            "image_flip": true,
+            "image_location": {"x":44, "y":56},
+            "image_zoom": 111,
+            "model": "aengus",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "alcina",
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "2",
+            "attacktype": "ranged",
+            "dices": { "0": "orangereroll", "1": "yellowreroll", "2": "none", "3": "none" },
+            "skills": { "0": "defense/untouchable", "1": "magic/spell_caster", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/alcina_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+
+            "image": "data/tiles/img/alcina.webp",
+            "imageHD": "data/tiles/img/alcina_hd.webp",
+            "image_location": {"x":55, "y":52},
+            "image_zoom": 132,
+            "model": "aengus",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "aleister",
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "1",
+            "attacktype": "contact",
+            "dices": { "0": "yellow", "1": "yellow", "2": "none", "3": "none" },
+            "skills": { "0": "miscellaneous/jinx", "1": "defense/protected", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/aleister_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+
+            "image": "data/tiles/img/aleister.webp",
+            "imageHD": "data/tiles/img/aleister_hd.webp",
+            "image_location": {"x":60, "y":50},
+            "image_zoom": 131,
+            "model": "aleister",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "chaghatai",
+            "colors": ["gray"],
+            "movement": "6",
+            "defense": "3",
+            "attacktype": "both",
+            "dices": { "0": "redreroll", "1": "redreroll", "2": "none", "3": "none" },
+            "dices2": { "0": "red", "1": "red", "2": "none", "3": "none" },
+            "skills": { "0": "movement/evasive", "1": "none", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/chaghatai_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+
+            "image": "data/tiles/img/chaghatai.webp",
+            "imageHD": "data/tiles/img/chaghatai_hd.webp",
+            "image_location": {"x":50, "y":54},
+            "image_zoom": 153,
+            "model": "chaghatai",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "davor",
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "yellowreroll", "2": "none", "3": "none" },
+            "skills": { "0": "defense/sacrifice", "1": "magic/spell_caster", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/davor_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+
+            "image": "data/tiles/img/davor.webp",
+            "imageHD": "data/tiles/img/davor_hd.webp",
+            "image_flip": true,
+            "image_location": {"x":65, "y":52},
+            "image_zoom": 106,
+            "model": "davor",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "elira",
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "redreroll", "1": "none", "2": "none", "3": "none" },
+            "skills": { "0": "movement/feline_grace", "1": "magic/spell_caster", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/elira_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+
+            "image": "data/tiles/img/elira.webp",
+            "imageHD": "data/tiles/img/elira_hd.webp",
+            "image_flip": true,
+            "image_location": {"x":49, "y":50},
+            "image_zoom": 102,
+            "model": "elira",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "gudrun",
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "orangereroll", "1": "orangereroll", "2": "none", "3": "none" },
+            "skills": { "0": "attack/precision_strike", "1": "movement/leap", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/gudrun_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+
+            "image": "data/tiles/img/gudrun.webp",
+            "imageHD": "data/tiles/img/gudrun_hd.webp",
+            "image_location": {"x":56, "y":49},
+            "image_zoom": 137,
+            "model": "gudrun",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "hanzi",
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "yellowreroll", "2": "yellow", "3": "none" },
+            "skills": { "0": "attack/counterattack", "1": "movement/feline_grace", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/hanzi_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+
+            "image": "data/tiles/img/hanzi.webp",
+            "imageHD": "data/tiles/img/hanzi_hd.webp",
+            "image_location": {"x":59, "y":51},
+            "image_zoom": 112,
+            "model": "hanzi",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "kane",
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "3",
+            "attacktype": "contact",
+            "dices": { "0": "orange", "1": "orange", "2": "none", "3": "none" },
+            "skills": { "0": "movement/leap", "1": "movement/swimming", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/kane_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+
+            "image": "data/tiles/img/kane.webp",
+            "imageHD": "data/tiles/img/kane_hd.webp",
+            "image_location": {"x":47, "y":52},
+            "image_zoom": 113,
+            "model": "kane",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "mhambi",
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "2",
+            "attacktype": "contact",
+            "dices": { "0": "red", "1": "orangereroll", "2": "none", "3": "none" },
+            "skills": { "0": "miscellaneous/support", "1": "attack/reach", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/mhambi_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+
+            "image": "data/tiles/img/mhambi.webp",
+            "imageHD": "data/tiles/img/mhambi_hd.webp",
+            "image_location": {"x":50, "y":57},
+            "image_zoom": 114,
+            "model": "mhambi",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "nafiza",
+            "colors": ["gray"],
+            "movement": "3",
+            "defense": "1",
+            "attacktype": "contact",
+            "dices": { "0": "red", "1": "red", "2": "none", "3": "none" },
+            "skills": { "0": "attack/precision_strike", "1": "movement/intangible", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/nafiza_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+
+            "image": "data/tiles/img/nafiza.webp",
+            "imageHD": "data/tiles/img/nafiza_hd.webp",
+            "image_location": {"x":65, "y":53},
+            "image_zoom": 106,
+            "model": "nafiza",
+            "origins": ["origins"]
+        },
+        
+        {
+            "id": "xyphon",
+            "colors": ["gray"],
+            "movement": "2",
+            "defense": "2",
+            "attacktype": "both",
+            "dices": { "0": "orange", "1": "orange", "2": "none", "3": "none" },
+            "dices2": { "0": "yellowreroll", "1": "none", "2": "none", "3": "none" },
+            "skills": { "0": "magic/spell_caster", "1": "none", "2": "none", "3": "none" },
+            "tokens": [ 
+                { "image": "data/tiles/img/xyphon_token.webp", "image_location": {"x":50, "y":50}, "image_zoom": 100 }
+             ],
+
+            "image": "data/tiles/img/xyphon.webp",
+            "imageHD": "data/tiles/img/xyphon_hd.webp",
+            "image_flip": true,
+            "image_location": {"x":48, "y":55},
+            "image_zoom": 109,
+            "model": "xyphon",
+            "origins": ["origins"]
         }
     ]
 }
