@@ -469,6 +469,18 @@
 .dialog .tile .field.attackdices + .field.attackdices {
     height: 58px;
 }
+.dialog .tile .field.attackreverse input[type=checkbox] {
+    width: auto;
+}
+.dialog .tile .field.attackreverse input[type=checkbox] + label {
+    display: inline;
+    font-family: unset;
+    font-size: 24px;
+    line-height: 42px;
+}
+.dialog .tile .field.attackreverse input[type=checkbox]:disabled + label {
+    opacity: 0.5;
+}
 .dialog .tile .field.attackdices label {
     margin-bottom: 2px;
 }

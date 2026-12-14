@@ -95,7 +95,7 @@ var Tile = mergeObject(StudioItem, {
         if (tile.dices && tile.dices[0] != "none")
         {
             dices.push(tile.dices);
-            if (tile.attacktype == "both")
+            if (tile.attacktype == "both" || tile.attacktype == "both2")
             {
                 attacksTypes.push("contact");
                 if (tile.dices2 && tile.dices2[0] != "none")
@@ -120,6 +120,12 @@ var Tile = mergeObject(StudioItem, {
             nbDices2 += dices[1].explosive ? 1 : 0;
             
             if (nbDices2 > nbDices1)
+            {
+                dices = [dices[1], dices[0]];
+                attacksTypes = [attacksTypes[1], attacksTypes[0]];
+            }
+
+            if (tile.attacktype == "both2")
             {
                 dices = [dices[1], dices[0]];
                 attacksTypes = [attacksTypes[1], attacksTypes[0]];
@@ -351,6 +357,10 @@ var Tile = mergeObject(StudioItem, {
                         + "<label for=\"eqexplosive2\">Explosif</label>" 
                     + "</div>"
                 + "</div>"
+                + "<div class=\"field attackreverse\">"
+                    + "<input type=\"checkbox\" id=\"tattackreverse\" name=\"tileattackreverse\" onchange=\"Tile._preview();\" disabled/>"
+                    + "<label for=\"tattackreverse\">" + Tile._i18n.attackReverse + "</label>"
+                + "</div>"
                 + "<div class=\"field skills\">"
                     + "<label for=\"tskills\">" + Tile._i18n.skills + "</label>"
                     + "<select id=\"tskills\" class=\"skills\" name=\"tileskills1\" onchange=\"Tile._preview();\"><option value=\"none\">" + Tile._i18n.skillsNone + "</option><option value=\"space\">" + Tile._i18n.skillsSpace + "</option>" + _skills() + "</select>"
@@ -494,15 +504,28 @@ var Tile = mergeObject(StudioItem, {
             k.attr("data-value", "")
                 .selectmenu({ appendTo: k.parent(), width: k.is(".dice") ? 40 : 58, change: function(event, selection) {
                     $(this).attr("data-value", selection.item.value);
+                    Tile._updateAttackReverse();
                     Tile._preview();
                 }});
         });
         Tile._card2form(tile);
+        Tile._updateAttackReverse();
 
         Tile._preview();
         
         $("#tname").focus();
     },    
+
+    _updateAttackReverse: function()
+    {
+        let reverse = $(".dialog input[name=tileattackreverse]")[0];
+        reverse.disabled = $(".dialog select[name=tiledices1]")[0].value == "none"
+            || $(".dialog select[name=tiledices21]")[0].value == "none";
+        if (reverse.disabled)
+        {
+            reverse.checked = false;
+        }
+    },
 
     _form2card: function()
     {
@@ -542,7 +565,7 @@ var Tile = mergeObject(StudioItem, {
         
         if ($(".dialog select[name=tiledices1]")[0].value != "none" && $(".dialog select[name=tiledices21]")[0].value != "none")
         {
-            o.attacktype = "both";
+            o.attacktype = $(".dialog input[name=tileattackreverse]")[0].checked ? "both2" : "both";
             o.dices = { 0: $(".dialog select[name=tiledices1]")[0].value, 1: $(".dialog select[name=tiledices2]")[0].value, 2: $(".dialog select[name=tiledices3]")[0].value, 3: $(".dialog select[name=tiledices4]")[0].value, explosive: $(".dialog input[name=tdiceexplosive]")[0].checked };
             o.dices2 = { 0: $(".dialog select[name=tiledices21]")[0].value, 1: $(".dialog select[name=tiledices22]")[0].value, 2: $(".dialog select[name=tiledices23]")[0].value, 3: $(".dialog select[name=tiledices24]")[0].value, explosive: $(".dialog input[name=tdiceexplosive2]")[0].checked };
         }
@@ -568,6 +591,7 @@ var Tile = mergeObject(StudioItem, {
         $(".dialog select[name=tcolor]")[0].value = tile.color; $(".dialog select[name=tcolor]").attr("data-value", tile.color);
         $(".dialog input[name=tilemovement]")[0].value = tile.movement;
         $(".dialog input[name=tiledefense]")[0].value = tile.defense;
+        $(".dialog input[name=tileattackreverse]")[0].checked = tile.attacktype == "both2";
         if (tile.attacktype == "contact")
         {
             $(".dialog select[name=tiledices1]")[0].value = tile.dices['0']; $(".dialog select[name=tiledices1]").attr("data-value", tile.dices['0']);

@@ -25,6 +25,7 @@ Tile._i18n = {
     'defensePh': "?",
     'attacktype': "Tipo di attacco",
     'dices': "Attacco",
+    'attackReverse': "Inverti",
     'skills': "Abilità",
     'skillsPh': "?",
     'skillsNone': "Nessuna",

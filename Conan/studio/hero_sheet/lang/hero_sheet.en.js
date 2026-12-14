@@ -36,6 +36,7 @@ HeroSheet._i18n = {
     'diceYellow': "Yellow",
     'diceYellowReroll': "Yellow \uf01e",
     'image': "Image (transparent background)",
+    'imageflip': "Mirror",
     'imagePh': "Enter the image address (http://...)",
     'imagelocation': "Location",
     'imagelocationPh': "0",

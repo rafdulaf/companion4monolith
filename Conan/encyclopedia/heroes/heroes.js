@@ -221,10 +221,12 @@ var EncyclopediaHeroes = {
         return {
             id: hero.id + "-" + Math.random(),
             name: hero.name,
+            nameSize: hero.nameSize,
             subname: hero.subname ? hero.subname : "",
             subnameSize: hero.subnameSize ? hero.subnameSize : "60",
 
             image: hero.imageHD && hd ? hero.imageHD + "?version=" + Version : (hero.image ? hero.image + "?version=" + Version : null),
+            imageflip: hero.image_flip === true || hero.image_flip === "true",
             imagelocation: hero.image_location || {x: "0", y: "50"},
             imagezoom: hero.image_zoom || "100",
             imagerotation: "0",

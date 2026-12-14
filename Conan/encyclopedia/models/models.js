@@ -162,11 +162,12 @@ var EncyclopediaModels = {
             }
 
             model = modelList[i - ignoredPrevious];
+            var names = EncyclopediaModels._findModelNamesList(model);
 
             models += "<a id='model-" + model.id + "' href='javascript:void(0)' data-count='" + (ignoredPrevious+1) + "' onclick='EncyclopediaModels.openModel(\"" + model.id + "\")'>";
             models += "<div>";
             models += "<img " + LazyImage + " src='" + model.thumb + "?version=" + Version + "'/>";
-            models += "<span>" + EncyclopediaModels._findModelNames(model) + "</span>"
+            models += "<span" + (names.length >= 3 ? " class='many-names'" : "") + ">" + (names.join(" / ") || model.id) + "</span>"
             models += "</div>";
             models += "</a>";
 
@@ -273,6 +274,11 @@ var EncyclopediaModels = {
     
     _findModelNames: function(model, sort)
     {
+        return EncyclopediaModels._findModelNamesList(model, sort).join(" / ") || (model ? model.id : '-');
+    },
+
+    _findModelNamesList: function(model, sort)
+    {
         var names = [];
         var noSpanNames = [];
 
@@ -331,7 +337,7 @@ var EncyclopediaModels = {
             }
         }
         
-        return names.join(" / ") || (model ? model.id : '-');
+        return names;
     },
 
     _findModelsById: function(id)
