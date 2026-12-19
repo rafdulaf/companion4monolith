@@ -338,7 +338,7 @@
         },
         "stygian_cloak": {
             "title": "Cape Stygienne",
-            "text": "Regagnez 1 {gem_blue} supplémentaire lorsque vous êtes actif."
+            "text": "Regagnez 1 {gem_blue} supplémentaire lorsque vous êtes Actif."
         },
         "lockpick": {
             "title": "Outil de Crochetage",
@@ -519,7 +519,7 @@
             "title": "Bâton d'Alchimiste"
         },
         "heart-of-the-elephant": {
-            "title": "Heart of the Elephant",
+            "title": "Coeur de l’Éléphant",
             "text": "\n\n\n\nRécupérez 3 {gem_blue} supplémentaires\nlors de la phase de Déclaration\nde l’état des Héros.",
             "textStyle": {
                 "textSize": 89,
@@ -611,7 +611,7 @@
             "text": "Défaussez cette carte pour ajouter {dice_red_reroll}{dice_red_reroll} à votre prochaine Attaque.",
             "textStyle": {
                 "textSize": 86,
-                "textInter": 70
+                "textInter": 90
             }
         }
     }
