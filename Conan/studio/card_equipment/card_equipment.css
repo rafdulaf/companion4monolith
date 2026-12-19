@@ -339,6 +339,7 @@
     width: 18px;
     vertical-align: sub;
     display: inline;
+    padding: 1px 0;
     margin-top: -7px;
     margin-bottom: 0px;
 }
