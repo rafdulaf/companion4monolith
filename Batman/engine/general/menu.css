@@ -158,18 +158,26 @@
     padding-top: 15px;    
 }
 
-.menu > div > ul > li > a
+/* Shared with the items of the account menu */
+.menu > div > ul > li > a,
+.account-profile strong,
+.account-logout
 {
   font-size: calc(var(--secondary-size) * 1.51rem);
   font-family: 'Secondary';
+  font-weight: normal;
   text-transform: uppercase;
-  display: block;
-  text-decoration: none;
   color: var(--menu-color);
   
   transition: color 0.3s ease;
 }
-.menu > div > ul > li > a:before
+.menu > div > ul > li > a
+{
+  display: block;
+  text-decoration: none;
+}
+.menu > div > ul > li > a:before,
+.account-logout:before
 {
   padding-right: 10px;
   width: 24px;
@@ -177,7 +185,8 @@
   text-align: center;   
   font-size: 0.6em; 
 }
-.menu > div > ul > li > a:hover
+.menu > div > ul > li > a:hover,
+.account-logout:hover
 {
   color: var(--menu-active-color);
 }

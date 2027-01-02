@@ -151,6 +151,16 @@
     
 }
 
+.toast-warning.toast-error {
+    border-top-color: #b71c1c;
+    background-color: #e53935;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+    max-height: 70vh;
+    overflow-y: auto;
+    cursor: pointer;
+}
+
 .toast-action-wrapper {
     &.show {
         &:before {

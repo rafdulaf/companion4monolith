@@ -313,13 +313,23 @@ var About = {
         })
     },
 
-    warnToast: function(text, delay) {
+    warnToast: function(text, delay, noconsole) {
+        if (noconsole !== false)
+        {
+            console.warn(text);
+        }
         About.clearToast();
         delay = delay || 3;
         $(document.body).append("<div class=\"toast-warning\" style=\"bottom: -100px; opacity: 0;\">" + text + "</div>");
         About._toastTimeout1 = window.setTimeout(function() { $(".toast-warning").css("bottom", "30px").css("opacity", "1"); }, 1);
         About._toastTimeout2 = window.setTimeout(function() { $(".toast-warning").css("bottom", "-100px").css("opacity", "0"); }, delay * 1000);
         About._toastTimeout3 = window.setTimeout(About.clearToast, delay * 1000 + 500);
+    },
+    // Unlike warnToast, the text is not interpreted as HTML
+    errorToast: function(text, delay) {
+        console.error(text);
+        About.warnToast("", delay || 8, false);
+        $(".toast-warning").addClass("toast-error").text(text).on("click", About.clearToast);
     },
     clearToast: function() {
         window.clearTimeout(About._toastTimeout1);

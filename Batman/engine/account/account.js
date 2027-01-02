@@ -10,15 +10,17 @@ Account = {
                 + "</button>"
                 + "<div class='account-menu' id='account-menu' hidden>"
                 + "<div class='account-profile' hidden><span class='account-picture'><span class='account-placeholder'></span><img hidden alt=''></span><strong></strong></div>"
-                + "<div class='account-login'><button type='button'><span class='account-provider-icon' aria-hidden='true'>FR</span><span class='account-provider-label'><span class='account-login-with'></span><span>the-overlord.com</span></span></button>"
-                + "<button type='button'><span class='account-provider-icon' aria-hidden='true'>EN</span><span class='account-provider-label'><span class='account-login-with'></span><span>the-overlord.net</span></span></button></div>"
-                + "<button type='button' class='account-logout' disabled hidden></button></div>");
+                + "<ul class='account-actions'>"
+                + "<li class='account-login'><button type='button' data-server='fr'><span class='account-provider-icon' aria-hidden='true'>FR</span><span class='account-provider-label'><span class='account-login-with'></span><span>the-overlord.com</span></span></button></li>"
+                + "<li class='account-login'><button type='button' data-server='en'><span class='account-provider-icon' aria-hidden='true'>EN</span><span class='account-provider-label'><span class='account-login-with'></span><span>the-overlord.net</span></span></button></li>"
+                + "<li class='account-logout-item' hidden><button type='button' class='account-logout'></button></li>"
+                + "</ul></div>");
 
         account.find(".account-login-with").text(Account._i18n.loginWith);
         account.find(".account-login button").on("click", function() {
-            alert("Not implemented yet");
+            Account.login($(this).data("server"));
         });
-        account.find(".account-logout").text(Account._i18n.logout);
+        account.find(".account-logout").text(Account._i18n.logout).on("click", Account.logout);
         account.find(".account-picture img").on("error", function() {
             $(this).prop("hidden", true).siblings(".account-placeholder").show();
         });
@@ -44,8 +46,48 @@ Account = {
             }
         });
         $(window).on("online offline", Account.updateConnectivity);
+        $(window).on("online", Account.refresh);
+        // Coming back with the browser history may restore the page as it was
+        $(window).on("pageshow", function(e) {
+            if (e.originalEvent.persisted)
+            {
+                Account.refresh();
+            }
+        });
         Account.setUser(null);
         Account.updateConnectivity();
+        Account.refresh();
+    },
+
+    refresh: function()
+    {
+        if (!navigator.onLine)
+        {
+            return;
+        }
+        $.getJSON("../api/login/me.php").done(function(response) {
+            Account.setUser(response.user || null);
+            if (response.loginError)
+            {
+                About.errorToast(Account._i18n.loginError + "\n(" + response.loginError + ")");
+            }
+        });
+    },
+
+    login: function(server)
+    {
+        var path = window.location.pathname.split("/");
+        var application = path[path.length - 2];
+        window.location.assign("../api/login/login.php?server=" + server
+                + "&app=" + encodeURIComponent(application)
+                + "&hash=" + encodeURIComponent(window.location.hash.substring(1)));
+    },
+
+    logout: function()
+    {
+        $.post("../api/login/logout.php").done(function() {
+            Account.setUser(null);
+        });
     },
 
     close: function()
@@ -63,8 +105,8 @@ Account = {
         var account = $(".header .account");
         account.find(".account-toggle")
             .attr("aria-label", user ? Account._i18n.account : Account._i18n.login)
-            .attr("title", user ? Account._i18n.account : Account._i18n.loginTooltip);
-        account.find(".account-profile, .account-logout").prop("hidden", !user);
+            .attr("title", user ? Account._i18n.loggedInTooltip.replace("{name}", function() { return user.name; }) : Account._i18n.loginTooltip);
+        account.find(".account-profile, .account-logout-item").prop("hidden", !user);
         account.find(".account-login").prop("hidden", !!user);
         account.find(".account-profile strong").text(user ? user.name : "");
         var images = account.find(".account-picture img");

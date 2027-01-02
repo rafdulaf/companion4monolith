@@ -42,6 +42,7 @@
     height: 100%;
     object-fit: cover;
     border-radius: 50%;
+    box-shadow: 0 0 6px rgba(0,0,0,.5);
 }
 .account-menu:not([hidden]) {
     position: absolute;
@@ -51,9 +52,9 @@
     width: min(320px, calc(100vw - 20px));
     padding: 12px;
     border-radius: 10px;
-    background: var(--account-menu-bg-color, var(--dialog-bg-color));
-    color: var(--dialog-color);
-    box-shadow: 0 0 0 1px var(--account-menu-border-color, transparent), 0 3px 12px rgba(0,0,0,.25);
+    background: var(--menu-bg-color);
+    color: var(--menu-color);
+    box-shadow: 0 3px 12px rgba(0,0,0,.25);
     font-family: 'Secondary';
 }
 .account-profile:not([hidden]) {
@@ -63,11 +64,23 @@
     margin-bottom: 12px;
     overflow-wrap: anywhere;
 }
+.account-menu .account-profile strong {
+    font-size: 2em;
+    min-width: 0;
+}
 .account-profile .account-picture {
     width: 64px;
     height: 64px;
     flex: none;
     font-size: 40px;
+}
+.account-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 .account-login button, .account-logout:not([hidden]) {
     display: block;
@@ -75,13 +88,15 @@
     padding: 10px;
     border: 0;
     text-align: left;
-    font: inherit;
 }
-.account-menu button:disabled {
-    color: var(--dialog-color);
+.account-logout:not([hidden]) {
     background: transparent;
-    opacity: .7;
-    cursor: not-allowed;
+    cursor: pointer;
+}
+.account-logout:before {
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    content: "\f2f5";
 }
 .account-login button {
     position: relative;
@@ -93,15 +108,12 @@
     text-align: center;
     cursor: pointer;
 }
-.account-login button + button {
-    margin-top: 8px;
-}
-.account-login button, .account-login button:disabled {
+.account-login button {
     color: var(--account-main-text-color, var(--floating-icon-color));
     background-color: var(--main-color);
     background-image: linear-gradient(var(--account-button-overlay, transparent), var(--account-button-overlay, transparent));
 }
-.account-login button:nth-child(2), .account-login button:nth-child(2):disabled {
+.account-login button[data-server='en'] {
     color: #000;
     background-color: var(--highlight-color);
 }

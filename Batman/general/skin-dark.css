@@ -3,8 +3,6 @@
     --highlight-color: #ED7F33;
     --account-button-overlay: rgba(0,0,0,.2);
     --account-badge-background: rgba(0,0,0,.05);
-    --account-menu-bg-color: var(--header-bg-color);
-    --account-menu-border-color: rgba(255,255,255,.18);
     
     --header-bg-color: #252525;
     --header-color: var(--main-color);
