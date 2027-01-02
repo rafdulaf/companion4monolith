@@ -5,6 +5,7 @@
         "vendors/css/slick-theme-1.8.0.css",
         "vendors/css/jquery-ui-1.14.2.min.css",
         "general/nav.css",
+        "account/account.css",
         "about/about.css",
         "general/body.css",
         "general/menu.css",
@@ -28,6 +29,8 @@
         "general/sw-register.js",
         "about/about.js",
         "about/lang/about.LANGUAGE.js",
+        "account/account.js",
+        "account/lang/account.LANGUAGE.js",
         "tutorial/tutorial.js",
         "tutorial/lang/tutorial.LANGUAGE.js",
         

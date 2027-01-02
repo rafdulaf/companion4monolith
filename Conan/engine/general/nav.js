@@ -251,8 +251,7 @@ Nav = {
         var sizes = ["size10", "size9", "size8", "size7", "size6", "size5", "size4", "size3", "size2", "size1", "size0", "size-1", "size-2"];
         t.removeClass(sizes.join(" "));
         
-        var tb = $(".header .toolbar")
-        var maxWidth = $(".header").width() - tb.width();
+        var maxWidth = $(".header .title").width();
         var maxHeight = 40;
         
         for (var i = 0; i < sizes.length; i++)
@@ -324,6 +323,7 @@ Nav = {
                     + "<nav class=\"toolbar\" id=\"" + Nav._id + "-toolbar\">"
                         + Nav._drawActions()
                     + "</nav>"
+                    + "<div class=\"account\" hidden></div>"
                     + "</header>"
                     + "<nav class=\"nav\" id=\"" + Nav._id + "\">"
                         + "<ul>" 
@@ -334,6 +334,7 @@ Nav = {
                         + Nav._drawContents()
                     + "</div>";
         $(document.body).prepend(code);
+        Account.initialize();
         
         document.fonts.ready.then(function() { Nav.updateTitle(); Nav.updateNav(); $(".nav-menu").each(function(i, s) { Nav.updateTabsSize(s) }); });
         $(window).on('resize', function() { Nav.updateTitle(); Nav.updateNav(); });

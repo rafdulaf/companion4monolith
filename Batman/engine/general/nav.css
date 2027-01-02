@@ -35,6 +35,7 @@
     text-transform: uppercase;
     overflow: hidden;
     flex: 1;
+    min-width: 0;
 }
 .header .title div {
     display: inline;
@@ -127,7 +128,7 @@
     overflow: hidden;
     opacity: var(--header-icon-opacity);
 }    
-    
+
 .nav {
     position: absolute;
     z-index: 2;
